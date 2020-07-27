@@ -4,11 +4,11 @@ Horses make two different types of pigments, red (pheomelanin) and black (eumela
 
 There are two alleles to extension*, named e and E**. E is dominant, so a horse with the genotype EE or Ee will have black hairs. A horse with the genotype ee will only have red hairs.
 
-EE or Ee: The horse is bay, black, or seal brown, or some dilution of one of those colors
+EE or Ee: The horse is bay, black, or seal brown, or based on one of those colors
 
 <img src="https://i.imgur.com/KrewUvb.png" alt="bay" width="200"/><img src="https://i.imgur.com/HP23SeJ.png" alt="black" width="200"/><img src="https://i.imgur.com/vScZ6x7.png" alt="seal brown" width="200"/>
 
-ee: The horse is chestnut or some dilution of chestnut
+ee: The horse is chestnut or chestnut based
 
 <img src="https://i.imgur.com/alxb6Li.png" alt="chestnut" width="200"/>
 
