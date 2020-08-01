@@ -40,3 +40,16 @@ Silver dapple is again simple, "Z" means "Z" and "z" means "z".
 
 ![Silver dapple in the gene book](https://i.imgur.com/frWRODD.png)
 ![Silver dapple in the horse simulator](https://i.imgur.com/FSO05Fx.png)
+
+### KIT
+The KIT gene in the horse book is split up in the horse simulator, into roan, sabino, dominant white, and tobiano.
+* \+ - normal (wild type), in the horse simulator this is rn+, sb1+, w+, and to+ (all of them at the same time).
+* To - tobiano, in the horse simulator this is "TO"
+* Rn - roan, in the horse simulator this is "Rn"
+* Sb1 - sabino 1, in the horse simulator this is also "Sb1"
+* W - dominant white, in the horse simulator this is also "W"
+* W20 - increases white markings, this does not exist in the horse simulator
+* To+W20 - both tobiano and W20 combined on the same allele, this is also not in the horse simulator
+
+![KIT in the gene book](https://i.imgur.com/mA5pZZp.png)
+![KIT in the horse simulator](https://i.imgur.com/8sN2Nyt.png)
