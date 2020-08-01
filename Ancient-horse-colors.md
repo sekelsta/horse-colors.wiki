@@ -1,5 +1,5 @@
 ## Before domestication
-The oldest known coat color of horses was bay dun. Even today, the only surviving wild horse, the Przewalksi's Wild Horse or takhi, is as a species bay dun. Bay dun is a tan or sandy light brown color, with a dark stripe down the back from the end of the mane to the start of the tail. The stripe and certain other markings are called "primitive markings" because of how old the dun color is. The mane, tail, and lower legs are black, as they are in bay horses.
+The oldest known coat color of horses was bay dun. Even today, the only surviving wild horse, the Przewalksi's Wild Horse or takhi, is consistently bay dun. Bay dun is a tan or sandy light brown color, with a dark stripe down the back from the end of the mane to the start of the tail. The stripe and certain other markings are called "primitive markings" because of how old the dun color is. The mane, tail, and lower legs are black, as they are in bay horses.
 
 Over 42,700 years ago, there was a mutation to the dun gene which created darker colored horses. It is called non-dun 1, and it changes the body color from the light brown dun to the much deeper brown color seen in bay horses. Non-dun 1 horses still have the stripe down the back like dun horses do. So at this point, there were bay dun horses as well as bay horses with primitive markings.
 
