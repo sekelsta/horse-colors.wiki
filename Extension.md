@@ -1,4 +1,4 @@
-Extension is a gene that affects horse coat color.
+Extension is a coat color gene which affects the presence of black pigment in horses.
 
 Horses make two different types of pigments, red (pheomelanin) and black (eumelanin). The red pigment can make colors ranging from a light yellowish brown to a deep reddish brown, while the black pigment can make colors ranging from a dark chocolate brown to black. Extension decides whether the horse can make black pigment only in the skin or if it can also "extend" into the hair.
 
