@@ -16,4 +16,4 @@ ee: The horse is chestnut or chestnut based
 
 *There is also another called e<sup>a</sup> which is effectively the same as e, except that genetic tests performed before 2000 when it was discovered may have mistaken it for E
 
-**E is sometimes also called "+" or "N".
+**E is sometimes also called "+" or "N"
