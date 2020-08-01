@@ -85,3 +85,6 @@ For pattern 1, "+" in the gene book is equivalent to "patn1" in the horse simula
 
 ![Pattern 1 in the gene book](https://i.imgur.com/4sEjUA0.png)
 ![Pattern 1 in the horse simulator](https://i.imgur.com/CdkokOn.png)
+
+### Flaxen and sooty
+The horse simulator shows flaxen and sooty, however they still have unknown genetics that may not work like the horse simulator shows. They do not appear in the gene book as there is no test for them, if they exist at all.
