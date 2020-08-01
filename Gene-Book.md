@@ -1,5 +1,13 @@
 Right click on a horse with a book to get a gene book. When you open it, there will be information about the horse's stats, speed, health, and jump. This is in the "physical inspection" section, and it's not perfectly accurate but more what you would see from looking at the horse. There will also be genetic test results for its colors. This is the "genetic tests" section, and it only includes what there is a test for in real life.
 
+# Stats
+Information about the health, speed, and jumping stats is found in the "physical inspection" section.
+From best to worst, most of the stats are described as "excellent", "good", "average", "poor", or "abysmal". Immune system health is different because it depends on genetic diversity, from best to worst it can be "diverse", "mediocre", "inbred", or "extremely inbred". Diverse includes both excellent diversity and good diversity.
+![Image of gene book open to stats](https://i.imgur.com/LBCpq3e.png)
+
+# Colors
+Genetic test results for the color genes are found in the "genetic tests" section.
+
 ## Using horse simulator
 You can use [this interactive website](https://horse.jenniferhoffman.net/horse-color-genetics.html) to find out more about what your horse's color genetics mean. To translate, look at your horse's gene book line by line. For each gene, it will list the name and which two alleles your horse has.
 
