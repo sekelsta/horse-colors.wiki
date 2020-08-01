@@ -53,3 +53,27 @@ The KIT gene in the horse book is split up in the horse simulator, into roan, sa
 
 ![KIT in the gene book](https://i.imgur.com/mA5pZZp.png)
 ![KIT in the horse simulator](https://i.imgur.com/8sN2Nyt.png)
+
+### Frame overo
+For frame overo, "O" means "O", and "+" in the book means "o" in the simulator.
+
+![Frame overo in the gene book](https://i.imgur.com/YMz0z0y.png)
+![Frame overo in the horse simulator](https://i.imgur.com/wOEZGKI.png)
+
+### Splashed white
+Splashed white can be on one of two genes, MITF or PAX3. In the horse simulator, there is only one splashed white and it is listed as "spl" or "SPL". In the mod, there is also only one splashed white so far and it is on MITf, so you can just think of MITF as being equivalent to splashed white. As usual "+" in the gene book means normal and it is the same as "spl" in the horse simulator, while "SW1" in the gene book is the same as "SPL" in the simulator.
+
+![MITF in the gene book](https://i.imgur.com/SP7bKdS.png)
+![Splashed white in the horse simulator](https://i.imgur.com/CzZsaJg.png)
+
+### Leopard complex
+A "+" in the gene book is equivalent to "lp" in the simulator, and "Lp" in the gene book is equivalent to "Lp" in the simulator.
+
+![Leopard complex in the gene book](https://i.imgur.com/C3t8cWQ.png)
+![Leopard complex in the horse simulator](https://i.imgur.com/8EKfOCf.png)
+
+### Pattern genes
+For pattern 1, "+" in the gene book is equivalent to "patn1" in the horse simulator, and "PATN" in the gene book is equivalent to "PATN1" in the simulator. Note that although the simulator shows all horses with PATN/+ as being full leopards, that genotype can also produce semi-leopards and large blankets. Pattern 2 will not show up in the gene book as there is no test for it, also it is not thought to exist as shown in the simulator. (see [Appaloosa Project - PATN2 is Not the Blanket Gene](https://www.appaloosaproject.co/articles/free-articles/61-patn2-is-not-the-blanket-gene.html)) There may eventually be a test for a gene which is named "pattern 2", but if there is it may act differently from the PATN2 in the horse simulator.
+
+![Pattern 1 in the gene book](https://i.imgur.com/4sEjUA0.png)
+![Pattern 1 in the horse simulator](https://i.imgur.com/CdkokOn.png)
