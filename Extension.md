@@ -8,7 +8,8 @@ EE or Ee: The horse is bay, black, or seal brown, or based on one of those color
 
 <img src="https://i.imgur.com/KrewUvb.png" alt="bay" width="200"/><img src="https://i.imgur.com/HP23SeJ.png" alt="black" width="200"/><img src="https://i.imgur.com/vScZ6x7.png" alt="seal brown" width="200"/>
 
-ee: The horse is chestnut or chestnut based
+ee: The horse is chestnut or chestnut based (alternately called sorrel)
+
 
 <img src="https://i.imgur.com/alxb6Li.png" alt="chestnut" width="200"/>
 
