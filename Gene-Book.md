@@ -5,5 +5,7 @@ You can use [this interactive website](https://horse.jenniferhoffman.net/horse-c
 
 Extension:
 This one is really simple, E means E and e means e.
+
 ![Extension in the gene book](https://imgur.com/O0WyDty)
+
 ![Extension in the horse simulator](https://i.imgur.com/39kFTQZ.png)
