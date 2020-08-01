@@ -2,7 +2,7 @@ Right click on a horse with a book to get a gene book. When you open it, there w
 
 # Stats
 Information about the health, speed, and jumping stats is found in the "physical inspection" section.
-From best to worst, most of the stats are described as "excellent", "good", "average", "poor", or "abysmal". Immune system health is different because it depends on genetic diversity, from best to worst it can be "diverse", "mediocre", "inbred", or "extremely inbred". Diverse includes both excellent diversity and good diversity.
+From best to worst, most of the stats are described as "excellent", "good", "average", "poor", or "abysmal". [[Immune system health|Immune system]] is different because it depends on genetic diversity, from best to worst it can be "diverse", "mediocre", "inbred", or "extremely inbred". Diverse includes both excellent diversity and good diversity.
 ![Image of gene book open to stats](https://i.imgur.com/LBCpq3e.png)
 
 # Colors
