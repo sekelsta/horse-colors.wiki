@@ -13,11 +13,16 @@ So before domestication, there would have been bay dun, grullo, bay with primiti
 In many species domestication comes with an explosion of new colors, and horses are no exception.
 
 The chestnut color and the sabino and tobiano patterns have been found in horses from the Bronze Age. 
-The chestnut mutation was first found in horses from 3,000-4,000 BC (5,000-6,000 years ago) in Siberia, which is very near the time of horse domestication. 
+Tobiano is at least 5,000 years old, as it was found in a horse from Kazakhstan 3654–3630 BC, around the time of horse domestication.
+The chestnut mutation was first found in horses from 3,000-4,000 BC (5,000-6,000 years ago) in Siberia.
 Sabino 1 was found in a horse from 2500-3000 BC in Siberia, so it's at least 4500 years old. 
-Tobiano is at least 3,000 years old, as it was found in a horse from Eastern Europe 1,000-1,500 BC. 
 
-It's unclear when the very common non-dun 2 mutation first appeared, as there was no test for it when some of these studies were done, but it's estimated to be a few thousand years old. 
+It's unclear when the now very common non-dun 2 mutation first appeared, as there was no test for it when some of these studies were done, but it's estimated to be a few thousand years old. Once it appeared, it would be the start of common modern colors such as the normal bay, black, and chestnut, without a dark stripe down the back.
+
+The oldest silver dapple horse found lived around 800 BC in Siberia. The first sign of the cream gene was a buckskin horse from about 600 BC, again in Siberia. 
+Pearl was detected in a horse from 400-600 AD Germany, though it was heterozygous so the dilution would not have been visible.
+
+
 
 For more info read:
 
@@ -26,3 +31,5 @@ For more info read:
 [Genotypes of predomestic horses match phenotypes painted in Paleolithic works of cave art](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3219153/) - more detail about the age of the leopard complex mutation
 
 [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4731265/](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4731265/) - includes info about the age of the alleles at the dun gene
+
+[Spotted phenotypes in horses lost attractiveness in the Middle Ages](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5141471/)
