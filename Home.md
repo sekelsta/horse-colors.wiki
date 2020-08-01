@@ -1,3 +1,3 @@
 Welcome to the horse-colors wiki!
 
-Info will go here soon.
+At the moment the most complete page is the one about the [[gene book]].
