@@ -20,8 +20,8 @@ Sabino 1 was found in a horse from 2500-3000 BC in Siberia, so it's at least 450
 It's unclear when the now very common non-dun 2 mutation first appeared, as there was no test for it when some of these studies were done, but it's estimated to be a few thousand years old. Once it appeared, it would be the start of common modern colors such as the normal bay, black, and chestnut, without a dark stripe down the back.
 
 The oldest silver dapple horse found lived around 800 BC in Siberia. The first sign of the cream gene was a buckskin horse from about 600 BC, again in Siberia. 
+The gray mutation is also thought to be thousands of years old.
 Pearl was detected in a horse from 400-600 AD Germany, though it was heterozygous so the dilution would not have been visible.
-
 
 
 For more info read:
