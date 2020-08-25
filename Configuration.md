@@ -1,0 +1,4 @@
+
+**How do I set the times to match serene seasons?**
+
+You can control color change rate, time for foals to grow up, and pregnancy length (if genders are enabled) independently. A full year in serene seasons is 96 minecraft days (32 hours) unless you set it to something else. So to set the color change to go by serene seasons years, you would change **yearLength** to **96.0** in the config. If you have genders enabled and want pregnancy to take a full serene seasons year (which I do not recommend - but if you want to wait 32 hours of actively playing for a foal, it's your choice) **pregnancyLength** is measured in ticks so you would set it to 96 days * 24000 ticks per day = **2304000** ticks. Then if you want to start riding your horses at 3 years old - and again, I don't really think it's worth waiting 96 real life hours for that just for the sake of consistency - you would set **growTime** to 96.0 * 3 = **288.0**.
