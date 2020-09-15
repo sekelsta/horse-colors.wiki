@@ -1,4 +1,4 @@
-Right click on a horse with a book to get a gene book. When you open it, there will be information about the horse's stats, speed, health, and jump. This is in the "physical inspection" section, and it's not perfectly accurate but more what you would see from looking at the horse. There will also be genetic test results for its colors. This is the "genetic tests" section, and it only includes what there is a test for in real life.
+Right click on a horse with a book to get a breeder's guidebook. When you open it, there will be information about the horse's stats, speed, health, and jump. This is in the "physical inspection" section, and it's not perfectly accurate but more what you would see from looking at the horse. There will also be genetic test results for its colors. This is the "genetic tests" section, and it only includes what there is a test for in real life.
 
 # Stats
 Information about the health, speed, and jumping stats is found in the "physical inspection" section.
