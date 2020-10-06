@@ -10,6 +10,8 @@ _G_: Gray, dominant
 
 _g_: Not gray, recessive
 
+Homozygous gray horses (those with G/G) turn white faster and are more likely to develop melanomas, as described [here](https://www.nature.com/articles/ng.185).
+
 ### Further reading
 * [Wikipedia](https://en.wikipedia.org/wiki/Gray_horse)
 * [UC Davis VGL](https://vgl.ucdavis.edu/test/gray)
