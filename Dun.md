@@ -1,4 +1,4 @@
-Dun horses are a lighter color with a dark stripe down the back. Before horses were first domesticated, most of them were dun. Now, most horses are the nd2 variant of non-dun.
+Dun is typically considered a dilution gene, but technically it is the wild type. Before horses were domesticated, most of them were dun. Today, dun horses are much less common and most horses have the non-dun 2 variant.
 
 The dun gene has three alleles:
 
