@@ -1,3 +1,23 @@
 Welcome to the Realistic Horse Genetics wiki!
 
-At the moment the most complete page is the one about the [[breeder's guidebook]].
+Read all about the [[breeder's guidebook]].
+
+Learn about [[immune system]] health.
+
+Walkthrough on editing the configuration file: [[Configuration]]
+
+Genes:
+* [[Extension]]
+* [[Agouti]]
+* [[Dun]]
+* [[Gray]]
+* [[Cream]]
+* [[Silver dapple]]
+* [[Tobiano]]
+* [[KIT (White)]]
+* [[Frame overo]]
+* [[MITF (Splashed white)]]
+* [[Leopard complex]]
+* [[Pattern 1]]
+
+The background on where the different horse colors came from: [[Ancient horse colors]]
