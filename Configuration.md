@@ -1,4 +1,39 @@
 
+### Editing the configuration file
+Find the config file (see below) and close Minecraft if it's open. Open the config file using a text editor, edit to change options, and save. Make sure to use a text editor such as notepad or gedit, not a word editor.
+
+Within the config file, some lines will start with a hash and some will have an equals sign. The ones that start with a hash are comments for you to read, describing the option below them. The computer reads what comes after the equals sign. For instance you might see:
+
+	#Enables or disables all features relating to gender.
+	enableGenders = false
+
+Then to enable genders, you could change it so it reads:
+
+	#Enables or disables all features relating to gender.
+	enableGenders = true
+
+**Alternately on Minecraft 1.12**
+
+Start up Minecraft. From the main menu, click Mods -> Realistic Horse Genetics -> Config. Pick a category and you'll see options you can change. Mouse over the options' names to get a description of what they do. Some options won't take effect until you restart Minecraft.
+
+### Finding the configuration file
+
+**From Minecraft**
+
+Start up modded Minecraft. From the main menu, select Mods -> Open mods folder. Go one folder up, then look for a folder named "config". Open that, and inside there should be a file named horse_colors-common.toml (if on Minecraft 1.13+) or horse_colors.cfg (if on Minecraft 1.12). Close Minecraft before editing the file.
+
+**Navigating directly**
+
+Alternately, you can navigate to the file directly. The path will depend on your system, and you still need to have started up Minecraft with the mod installed at least once to generate the initial config file.
+
+Linux: ~/.minecraft/config
+
+Windows: %appdata%\.minecraft\config
+
+Mac: ~/Library/Application Support/minecraft/config
+
+
+## Configuration FAQ
 **How do I set the times to match serene seasons?**
 
 You can control color change rate, time for foals to grow up, and pregnancy length (if genders are enabled) independently. A full year in serene seasons is 96 minecraft days (32 hours) unless you set it to something else. So to set the color change to go by serene seasons years, you would change **yearLength** to **96.0** in the config. If you have genders enabled and want pregnancy to take a full serene seasons year (which I do not recommend - but if you want to wait 32 hours of actively playing for a foal, it's your choice) **pregnancyLength** is measured in ticks so you would set it to 96 days * 24000 ticks per day = **2304000** ticks. Then if you want to start riding your horses at 3 years old - and again, I don't really think it's worth waiting 96 real life hours for that just for the sake of consistency - you would set **growTime** to 96.0 * 3 = **288.0**.
