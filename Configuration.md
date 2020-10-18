@@ -1,4 +1,4 @@
-
+## Single player
 ### Editing the configuration file
 Find the config file (see below) and close Minecraft if it's open. Open the config file using a text editor, edit to change options, and save. Make sure to use a text editor such as notepad or gedit, not a word editor.
 
@@ -31,6 +31,14 @@ Linux: ~/.minecraft/config
 Windows: %appdata%\.minecraft\config
 
 Mac: ~/Library/Application Support/minecraft/config
+
+## LAN multiplayer
+If playing together over LAN, make sure everyone has the same config settings. Other than that, it's the same as single-player.
+
+## Dedicated servers
+Changing config settings on a dedicated server may be different depending on how the server is hosted. If you are hosting it yourself, you can probably figure it out. If you have a hosting provider, see if they have a way for you to change it.
+
+Either way, it's best if players have the same config settings as the server.
 
 
 ## Configuration FAQ
