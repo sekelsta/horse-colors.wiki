@@ -1,5 +1,7 @@
 The **leopard complex** gene is required to create appaloosa patterns. Horses with the leopard complex may be varnish roan, spotted blanket, snowcap, leopard, or fewspot patterned. Which pattern appears will depend on other genes, one of which is [[PATN1]]. Other unknown genes generally have a smaller effect on the pattern.
 
+The white patterns created by the leopard complex and related genes can appear on top of any base color. When a pinto pattern is also present, the horse may be called a pintaloosa and will generally have more white than a horse with either pattern alone. For instance a tobiano leopard would have solid white areas and white areas with spots of color.
+
 The leopard complex gene appears to cause congenital stationary night blindness (CSNB) when it is homozygous. In game, night blind horses will move slowly and carefully at night.
 
 Leopard complex also increases the risk that a horse will have equine recurrent uveitis (ERU). In game, that means lower max health. There are thought to be other genetic risk factors for ERU ([see here](https://equimanagement.com/articles/risk-factors-for-equine-recurrent-uveitis-in-appaloosas)), possibly linked to the major histocompatibility complex ([see here](https://pubmed.ncbi.nlm.nih.gov/24467435/)). Read more about ERU [here](https://www.appaloosaproject.co/free-articles/8-equine-recurrent-uveitis.html).
