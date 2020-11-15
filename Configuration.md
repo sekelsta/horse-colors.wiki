@@ -44,6 +44,11 @@ Either way, it's best if players have the same config settings as the server.
 
 
 ## Configuration FAQ
+**Help, I'm seeing some crazy symbols** <br/>
+that look like "Â0F÷…Ü!HÈ¤A!7páªÅ­„tŠü”$‚Ç7ˆE±fÞÌ÷Î&ºKeÌÅ¥¨)pAºSX<ŒÕÔ6d£«5½¥\ðj“o}Ã|=€ïpÅ%é†­›]¡8¥¬)>Ìë:MÅd¼—_îøÁv”BÓnkM¥‚A«ã½ÐJ2¡„Ø†¯†;òÿ¼H÷PK½æSç”   #  PK  PK           PK  xiQQ½|`Eö›™•%ËëÄ±Óœ^p\â^ÒãÄNbp	±S)B–e[‰,IN¡59ŽâÐ"
+
+You've most likely tried to open the jar file instead of the config file. See "Finding the config file" above.
+
 **How do I set the times to match serene seasons?**
 
 You can control color change rate, time for foals to grow up, and pregnancy length (if genders are enabled) independently. A full year in serene seasons is 96 minecraft days (32 hours) unless you set it to something else. So to set the color change to go by serene seasons years, you would change **yearLength** to **96.0** in the config. If you have genders enabled and want pregnancy to take a full serene seasons year (which I do not recommend - but if you want to wait 32 hours of actively playing for a foal, it's your choice) **pregnancyLength** is measured in ticks so you would set it to 96 days * 24000 ticks per day = **2304000** ticks. Then if you want to start riding your horses at 3 years old - and again, I don't really think it's worth waiting 96 real life hours for that just for the sake of consistency - you would set **growTime** to 96.0 * 3 = **288.0**.
