@@ -1,6 +1,6 @@
 ## Single player
 ### Editing the configuration file
-Find the config file (see below) and close Minecraft if it's open. Open the config file using a text editor, edit to change options, and save. Make sure to use a text editor such as notepad or gedit, not a word editor.
+Find the config file (see below) and close Minecraft if it's open. Open the config file using a text editor such as notepad (Windows), Text Edit (Mac), or gedit (some Linux). It needs to be a text editor, not a word editor. Then edit it to change the options, save, and start up Minecraft.
 
 Within the config file, some lines will start with a hash and some will have an equals sign. The ones that start with a hash are comments for you to read, describing the option below them. The computer reads what comes after the equals sign. For instance you might see:
 
@@ -11,6 +11,8 @@ Then to enable genders, you could change it so it reads:
 
 	#Enables or disables all features relating to gender.
 	enableGenders = true
+
+<sub>If you want to be super fancy - and this is totally not required! - you could install [Atom](https://atom.io/) for your text editor. Then when you edit, different parts of the text will be different colors depending on what they're for. The default color theme shows values you can change in orange, syntax mistakes in white, and other stuff that you shouldn't change in other colors.</sub>
 
 **Alternately on Minecraft 1.12**
 
