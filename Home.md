@@ -1,5 +1,7 @@
 Welcome to the Realistic Horse Genetics wiki!
 
+See the basics of [[breeding]], including info on genders and pregnancy if those are enabled
+
 Read all about the [[breeder's guidebook]].
 
 Learn about [[immune system]] health.
