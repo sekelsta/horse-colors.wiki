@@ -12,6 +12,8 @@ Then to enable genders, you could change it so it reads:
 	#Enables or disables all features relating to gender.
 	enableGenders = true
 
+Be careful to follow the format exactly. For instance, typing `True` instead of `true` will confuse it and make the game crash. If this happens, or for any other reason you want to restore the default settings, just delete the config file and a new one will be generated.
+
 <sub>If you want to be super fancy - and this is totally not required! - you could install [Atom](https://atom.io/) for your text editor. Then when you edit, different parts of the text will be different colors depending on what they're for. The default color theme shows values you can change in orange, syntax mistakes in white, and other stuff that you shouldn't change in other colors.</sub>
 
 **Alternately on Minecraft 1.12**
