@@ -1,0 +1,6 @@
+Mushroom is a recessive gene. It alters red pigment, making it lighter and grayer.
+
+These horses are both chestnut-based mushroom.
+
+<img src="https://i.imgur.com/EgfKBWp.png" alt="Mushroom on chestnut, version 1.5.0" width=400/>
+<img src="https://i.imgur.com/8fkSOIx.png" alt="Mushroom on chestnut, version 1.5.0" width=400/>
