@@ -21,5 +21,6 @@ Genes:
 * [[MITF (Splashed white)]]
 * [[Leopard complex]]
 * [[Pattern 1]]
+* [[Mushroom]]
 
 The background on where the different horse colors came from: [[Ancient horse colors]]
