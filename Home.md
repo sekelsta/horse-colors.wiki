@@ -8,6 +8,8 @@ Learn about [[immune system]] health.
 
 Walkthrough on editing the configuration file: [[Configuration]]
 
+Info about the [[sizes|size]] of horses
+
 Genes:
 * [[Extension]]
 * [[Agouti]]
