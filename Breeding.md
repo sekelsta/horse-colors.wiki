@@ -1,4 +1,4 @@
-Breeding is similar to vanilla Minecraft. Feed horses golden carrots or golden apples to make them enter love mode, let two horses in love mode touch noses, and a foal appears.
+Breeding is similar to vanilla Minecraft. Feed tame horses golden carrots or golden apples to make them enter love mode, let two horses in love mode touch noses, and a foal appears.
 
 In some cases a foal will not appear, and the horses will spawn black smoke particles. This means the baby got bad genes and died in the womb before there was any sign of pregnancy. Breeding two dominant white horses together can cause this, if the would-be foal inherits the dominant white gene from both parents.
 
