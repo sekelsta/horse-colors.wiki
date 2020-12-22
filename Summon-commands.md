@@ -1,0 +1,20 @@
+## Colors
+As of version 1.5.2, it's possible to specify genes when summoning a horse.
+
+For instance:
+`/summon horse_colors:horse_felinoid ~ ~ ~ {extension:[I;0,0]}`
+will summon a random horse with e/e at [[extension]].  The name of the gene is `extension` and is lowercase. Then for the value it wants a list of two numbers representing the two alleles. For extension, 0 means 'e'. The `I;` specifies that they are integers. Without this the command will not work. Any genes not listed will be chosen at random, so while this command can produce chestnut horses, it can also produce red dun, red roan, chestnut tobiano, palomino, or any other chestnut based color.
+
+To specify more than one gene, just put them both inside the brackets separated by a comma. So `/summon horse_colors:horse_felinoid ~ ~ ~ {extension:[I;1,0], agouti:[I;0,0]}` specifies that the horse will be E/e at [[extension]] and a/a at [[agouti]]. The horse it summons will be black-based with the genetic potential for chestnut-based foals.
+
+
+
+
+## Stats
+To summon a horse with the best stat genes, use
+
+version 1.2.3 or earlier (make sure you have useGeneticStats enabled in the config):  `/summon horse_colors:horse_felinoid ~ ~ ~ {SpeedGenes:-1, HealthGenes:-1, JumpGenes:-1}`
+
+version 1.2.4 or later: `/summon horse_colors:horse_felinoid ~ ~ ~ {SpeedGenes:-1, HealthGenes:-1, JumpGenes:-1, MHC1: 107374182, MHC2: 107374182, Immune: 107374182}`
+
+In versions before 1.5.2, this will only make splashed white flaxen liver chestnut horses. If for some reason you want the worst stat genes, just replace all those numbers with 0.
