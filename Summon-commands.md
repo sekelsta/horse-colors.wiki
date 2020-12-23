@@ -7,21 +7,21 @@ will summon a random horse with e/e at [[extension]].  The name of the gene is `
 
 To specify more than one gene, just put them both inside the brackets separated by a comma. So `/summon horse_colors:horse_felinoid ~ ~ ~ {extension:[I;1,0], agouti:[I;0,0]}` specifies that the horse will be E/e at [[extension]] and a/a at [[agouti]]. The horse it summons will be black-based with the genetic potential for chestnut-based foals.
 
-Gene names:
-* extension
-* agouti
-* dun
-* gray
-* cream
-* KIT
-* MITF
-* leopard
-* PATN1
-* frame
-* silver
-* LCORL
-* HMGA2
-* mushroom
+Gene names and allele numbers:
+* extension (0, 1)
+* agouti (0, 1, 4)
+* dun (0, 1, 2)
+* gray (0, 1)
+* cream (0, 1, 2, 3, 4)
+* KIT (0 to 7, 9, 11 to 15)
+* MITF (0, 3)
+* leopard (0, 1)
+* PATN1 (0, 1)
+* frame (0, 1)
+* silver (0, 1)
+* LCORL (0, 1)
+* HMGA2 (0, 1)
+* mushroom (0, 1)
 
 
 ## Stats
