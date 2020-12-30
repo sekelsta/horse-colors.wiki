@@ -23,6 +23,7 @@ Gene names and allele numbers:
 * HMGA2 (0, 1)
 * mushroom (0, 1)
 
+Use _only_ those numbers with those genes. Any other numbers may cause issues.
 
 ## Stats
 To summon a horse with the best stat genes, use
