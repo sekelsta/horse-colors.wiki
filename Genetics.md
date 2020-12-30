@@ -12,3 +12,9 @@ Genes that are linked form what is called a "linkage group". [[Tobiano]], chestn
 ## Mutations
 
 Mutations are similar to those found in Minecraft, but rarer and with a smaller effect. When the parents pass on their genes, for each allele there is a chance that a mutation happens determined by the `mutationChance` [[configuration]] option. By default the chance is 1/2000. When there is a mutation, one parent's allele is replaced with a random allele out of those that can appear in its species. Each allele in each gene has an independent chance to have a mutation, meaning a single foal can have multiple mutations.
+
+## Version history
+
+* Version 1.2.3 introduced chromosome linkage.
+* Version 1.2.1 introduced mutations.
+
