@@ -1,4 +1,4 @@
-Mushroom is a recessive gene. It alters red pigment, making it lighter and grayer.
+Mushroom is a recessive gene. It alters red pigment, making it lighter and grayer. Mushroom can affect any color with red pigment.
 
 These horses are both chestnut-based mushroom.
 
