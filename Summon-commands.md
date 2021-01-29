@@ -35,20 +35,23 @@ version 1.2.4 or later: `/summon horse_colors:horse_felinoid ~ ~ ~ {SpeedGenes:-
 In versions before 1.5.2, this will only make splashed white flaxen liver chestnut horses. If for some reason you want the worst stat genes, just replace all those numbers with 0.
 
 ## Examples
-A horse or pony more likely to be small, any color:
+A horse or pony more likely to be **small**, any color:
 `/summon horse_colors:horse_felinoid ~ ~ ~ {LCORL:[I;0,0], HMGA2:[I;1,1]}`
 
-A horse more likely to be large, any color:
+A horse more likely to be **large**, any color:
 `/summon horse_colors:horse_felinoid ~ ~ ~ {LCORL:[I;1,1], HMGA2:[I;0,0]}`
 
-Any black-based color (e.g. black, blue roan, grullo/mouse dun, black tobiano):
+Any **black-based** color (e.g. black, blue roan, grullo/mouse dun, black tobiano):
 `/summon horse_colors:horse_felinoid ~ ~ ~ {extension:[I;1,1], agouti:[I;0,0]}`
 
-Bay with no testable pinto patterns:
+**Bay** with no testable pinto patterns:
 `/summon horse_colors:horse_felinoid ~ ~ ~ {extension:[I;1,1], agouti:[I;4,4], dun:[I;0,0], gray:[I;0,0], cream:[I;0,0], KIT:[I;0,0], MITF:[3,3], leopard:[I;0,0], frame:[I;0,0}, silver:[I;0,0]}`
 
-A small horse or pony with the mushroom dilution, on any base color:
+A **small** horse or pony with the **mushroom** dilution, on any base color:
 `/summon horse_colors:horse_felinoid ~ ~ ~ {LCORL:[I;0,0], HMGA2:[I;1,1], mushroom:[I;1,1]}`
 
-A horse with leopard spots or semileopard pattern, any base color, no other testable pinto patterns, not gray:
+A horse with **leopard** spots or semileopard pattern, any base color, no other testable pinto patterns, not gray:
 `/summon horse_colors:horse_felinoid ~ ~ ~ {gray:[I;0,0], KIT:[I;0,0], MITF:[3,3], leopard:[I;1,0], PATN1:[I;1,0], frame:[I;0,0}}`
+
+A **gray** horse with high **jump**:
+`/summon horse_colors:horse_felinoid ~ ~ ~ {gray:[I;1,0], JumpGenes:-1}`
