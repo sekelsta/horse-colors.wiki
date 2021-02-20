@@ -26,3 +26,5 @@ Genes:
 * [[Mushroom]]
 
 The background on where the different horse colors came from: [[Ancient horse colors]]
+
+Which Minecraft versions are currently supported: [[Supported Versions]]
