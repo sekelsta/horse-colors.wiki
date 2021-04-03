@@ -10,7 +10,7 @@ AA or Aa: If the horse can produce black pigment (i.e. not chestnut / not [[ee a
 
 aa: If both alleles are _a_, the horse cannot restrict the black pigment and will be solid black.
 
-**Other variants**
+**Other hypothetical variants**
 
 Seal brown describes horses which appear nearly black but have some red pigment visible in the "soft areas", the flanks, around the muzzle, and around the eye. Some believe that seal brown is caused by a variant of agouti called _a<sup>t</sup>_.
 
