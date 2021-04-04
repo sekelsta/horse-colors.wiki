@@ -49,7 +49,7 @@ When deciding what to call an allele, the most important thing is that someone r
 
 In general, an animal has two copies of each gene. One came from its mother, and the other came from its father. When it has children, it randomly chooses one of the two copies to pass on to each child.
 
-Each copy of the gene is made of a particular sequence of letters, that is, each copy is one allele. For instance, each copy of the horse's agouti gene can be either the **A** allele or the **a** allele. So a horse can have A/A, A/a, or a/a.
+Each copy of the gene is made of a particular sequence of letters, that is, each copy is one allele. For instance, each copy of the horse's agouti gene can be either the **A** allele or the **a** allele. So a horse can have A/A, A/a, or a/a. Order doesn't matter; a/A is the same as A/a.
 
 ## Dominance
 In horses, the _**A**_ allele of agouti is responsible for the bay coat color (brown body, black mane, tail, and lower legs) and as you'd expect a horse with two copies of _**A**_ is bay. Meanwhile, the _**a**_ allele causes a solid black horse, and a horse with two copies of _**a**_ is black. But what about a horse with one copy of _**A**_ and one copy of _**a**_? That depends on which allele is dominant.
