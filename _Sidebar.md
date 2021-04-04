@@ -1,6 +1,7 @@
 * [[Home]]
 * [[Breeding]]
 * [[Size]]
+* [[Intro to Genetics]]
 * [[Immune system]]
 * [[Configuration]]
 * [[Summon commands]]
