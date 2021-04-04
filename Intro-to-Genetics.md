@@ -1,4 +1,4 @@
-Children are similar to their parents because of genetics, the way traits are inherited from one generation to the next. Traits such as coat color are determined by genes, which are made of DNA.
+Children are similar to their parents because of genetics, the way traits are inherited from one generation to the next. Traits such as eye color, hair/fur color, and height are determined by genes, which are made of DNA.
 # DNA
 
 Here's a small piece of DNA. The left side shows how the atoms are arranged. It looks pretty complicated, but it's actually made of just four different types of pieces. We call them **A** for adenine, **T** for thymine, **C** for cytosine, and **G** for guanine. The right side shows how the pieces fit together. A is always across from T, and C is always across from G.
@@ -58,7 +58,7 @@ In horses, the _**A**_ allele of agouti is responsible for the bay coat color (b
 
 An allele is _dominant_ if only one copy needs to be present for it to show. On the other hand, an allele is _recessive_ if it needs two copies to show. Another way of saying this is that if a horse has two different alleles of a gene, and one of the alleles is dominant over the other, the horse will look the same as if it had two copies of the dominant allele. It's standard to name dominant alleles in uppercase and recessive alleles in lowercase.
 
-Of the agouti alleles, _**A**_ is dominant and _**a**_ is recessive. That means a horse  with A/a is bay just like a horse with A/A.
+Of the agouti alleles, _**A**_ is dominant and _**a**_ is recessive. That means a horse with A/a is bay just like a horse with A/A. At the gene level, the two different copies _**A**_ and _**a**_ have different instructions that make different proteins. The copy with the _**A**_ allele makes a protein that works properly, whereas the copy with the _**a**_ allele makes a protein that does nothing in particular. A horse with A/a will make half as much working agouti protein as a horse with A/A, but it's still enough to function as normal. That's why A/a appears the same as A/A.
 
 Not all genes have one dominant allele and one recessive allele. Sometimes both alleles are equally dominant, sometimes there's more than two alleles that sort neatly from most dominant to most recessive, and sometimes there's more than two alleles but they don't sort neatly.
 
