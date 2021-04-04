@@ -20,6 +20,8 @@ DNA forms chains of letters that are very, very long. Think 100 million letters 
 # Gene
 A gene is the DNA used as instructions on how to make a particular protein. Proteins are well known for their role in muscles, but they actually do much more. Almost everything your body needs to get done, it uses proteins to do. Each different type of protein is made using the instructions from its gene.
 
+If you think of a chromosome as like a book, then a gene is like a chapter.
+
 The drawing below shows a gene within a chromosome. The gene is colored blue, and the rest of the DNA is colored gray. It's all DNA, so what makes this one section different? The gene is read as instructions on how to make a protein. The DNA on either side may help decide when and where to make the protein, but not how.
 
 <img src="https://i.imgur.com/RBRXnVA.png" alt="A gene within a larger piece of DNA" width="600"/>
@@ -37,8 +39,25 @@ The agouti gene in the horse happens to have two known alleles, but other genes 
 
 ### Allele names
 
-When we want to talk about an allele, it's really awkward to have to say things like "the wild-type agouti allele" or "the agouti mutation that deletes letters 2174–2184". Instead, we give them shorter names. There's a couple different ways to do this, and sometimes we end up with multiple names for the same allele.
+When we want to talk about an allele, it's really awkward to have to say things like "the wild-type agouti allele" or "the agouti mutation that deletes letters 2174–2184". Instead, we give them shorter names. The wild type agouti allele is usually called _**A**_ (but may also be called  _**A<sup>A</sup>**_ or _**ASIP<sup>+</sup>**_) and the mutated agouti allele is usually called _**a**_ (but may also be called _**A<sup>a</sup>**_ or _**ASIP<sup>a</sup>**_).
 
-One format is to just use names for the alleles, and let the context make it clear which gene they are for. The wild-type agouti allele is usually called _**A**_, and the mutated one is usually called _**a**_. These follow the convention that a [dominant allele](https://en.wikipedia.org/wiki/Dominance_(genetics)) uses uppercase while a recessive allele uses lowercase. Another convention is that any gene's wild type allele can also be called _**+**_. When deciding what to call an allele, the most important thing is that someone reading or listening knows which allele you mean.
+By convention, uppercase names are for [dominant alleles](https://en.wikipedia.org/wiki/Dominance_(genetics)) while recessive alleles use lowercase. Alternately, the wild type allele of any gene can be named _**+**_.
 
-If we want to be extra clear which gene the allele is found at, we can include that in the name. The gene abbreviation comes first, then the allele name is written as a superscript. Agouti can be abbreviated as A or ASIP, so the wild-type allele can be called _**A<sup>A</sup>**_ or _**ASIP<sup>A</sup>**_ and the mutated allele can be called _**A<sup>a</sup>**_ or _**ASIP<sup>a</sup>**_.
+When deciding what to call an allele, the most important thing is that someone reading or listening knows which allele you mean.
+
+# Inheritance
+
+In general, an animal has two copies of each gene. One came from its mother, and the other came from its father. When it has children, it randomly chooses one of the two copies to pass on to each child.
+
+Each copy of the gene is made of a particular sequence of letters, that is, each copy is one allele. For instance, each copy of the horse's agouti gene can be either the **A** allele or the **a** allele. So a horse can have A/A, A/a, or a/a.
+
+## Dominance
+In horses, the _**A**_ allele of agouti is responsible for the bay coat color (brown body, black mane, tail, and lower legs) and as you'd expect a horse with two copies of _**A**_ is bay. Meanwhile, the _**a**_ allele causes a solid black horse, and a horse with two copies of _**a**_ is black. But what about a horse with one copy of _**A**_ and one copy of _**a**_? That depends on which allele is dominant.
+
+<img src="https://i.imgur.com/uOqFJFI.png" alt="black a/a"/><img src="https://i.imgur.com/GPHrnWH.png" alt="bay A/a"/><img src="https://i.imgur.com/5qe1wQe.png" alt="bay A/A"/>
+
+An allele is _dominant_ if only one copy needs to be present for it to show. On the other hand, an allele is _recessive_ if it needs two copies to show. Another way of saying this is that if a horse has two different alleles of a gene, and one of the alleles is dominant over the other, the horse will look the same as if it had two copies of the dominant allele. It's standard to name dominant alleles in uppercase and recessive alleles in lowercase.
+
+Of the agouti alleles, _**A**_ is dominant and _**a**_ is recessive. That means a horse  with A/a is bay just like a horse with A/A.
+
+Not all genes have one dominant allele and one recessive allele. Sometimes both alleles are equally dominant, sometimes there's more than two alleles and they sort neatly from most dominant to most recessive, and sometimes there's more than two alleles but they don't sort neatly.
