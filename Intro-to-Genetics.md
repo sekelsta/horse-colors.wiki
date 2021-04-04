@@ -63,7 +63,7 @@ Of the agouti alleles, _**A**_ is dominant and _**a**_ is recessive. That means 
 Not all genes have one dominant allele and one recessive allele. Sometimes both alleles are equally dominant, sometimes there's more than two alleles that sort neatly from most dominant to most recessive, and sometimes there's more than two alleles but they don't sort neatly.
 
 ## Punnett squares
-An easy way to calculate what color foal you can get from breeding two parents is to use a Punnett square. The parents go in the big squares on the top and left, and the 4x4 group of squares shows what colors the foal can be. Each foal gets the allele above it from one parent and the allele to the left of it from the other, and then by knowing what the alleles do you can figure out which color the foal will be.
+An easy way to calculate what color foal you can get from breeding two parents is to use a [Punnett square](https://en.wikipedia.org/wiki/Punnett_square). The parents go in the big squares on the top and left, and the 4x4 group of squares shows what colors the foal can be. Each foal gets the allele above it from one parent and the allele to the left of it from the other, and then by knowing what the alleles do you can figure out which color the foal will be.
 
 <img src="https://i.imgur.com/tHNZPbW.png" alt="A/a cross A/a Punnett square" width=600/>
 
