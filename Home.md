@@ -4,6 +4,8 @@ See the basics of [[breeding]], including info on genders and pregnancy if those
 
 Read all about the [[breeder's guidebook]].
 
+[[Intro to Genetics]]
+
 Learn about [[immune system]] health.
 
 Walkthrough on editing the configuration file: [[Configuration]]
