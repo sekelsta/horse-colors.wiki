@@ -8,6 +8,18 @@ _nd1_: Non-dun 1. This gives the horse the dark dorsal stripe but the color is s
 
 _nd2_: Non-dun 2. This makes darker colors such as bay, black, and chestnut, and it is recessive.
 
+<img src="https://i.imgur.com/ieKg489.png" alt="bay dun" width ="300"/>
+<img src="https://i.imgur.com/uLLYkGb.png" alt="grullo (black with dun)" width ="300"/>
+<img src="https://i.imgur.com/aBC2MZ3.png" alt="red dun (chestnut with dun)" width ="300"/>
+<br>
+<img src="https://i.imgur.com/lBPZsHG.png" alt="bay nd1" width ="300"/>
+<img src="https://i.imgur.com/dfZaY2A.png" alt="black nd1" width ="300"/>
+<img src="https://i.imgur.com/44LV5q5.png" alt="chestnut nd1" width ="300"/>
+<br>
+<img src="https://i.imgur.com/rSOkoFk.png" alt="bay (nd2)" width ="300"/>
+<img src="https://i.imgur.com/bgoOuL5.png" alt="black (nd2)" width ="300"/>
+<img src="https://i.imgur.com/20gWzNU.png" alt="chestnut (nd2)" width ="300"/>
+
 ### Further Reading
 * [Wikipedia](https://en.wikipedia.org/wiki/Dun_gene)
 * [UC Davis VGL](https://vgl.ucdavis.edu/test/dun-horse)
