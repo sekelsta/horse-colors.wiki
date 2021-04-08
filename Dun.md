@@ -4,9 +4,9 @@ The dun gene has three alleles:
 
 _D_: Dun, dominant. This makes the horse lighter in color but with a dark stripe down the back.
 
-_nd1_: Non-dun 1. This gives the horse the dark dorsal stripe but the color is still dark. It is dominant over _nd2_ and recessive to _D_.
+_nd1_: Non-dun 1. This gives the horse the dark dorsal stripe but the color is still dark. It is dominant over _nd2_ and recessive to _D_. This allele can also be called _d1_.
 
-_nd2_: Non-dun 2. This makes darker colors such as bay, black, and chestnut, and it is recessive.
+_nd2_: Non-dun 2. This makes darker colors such as bay, black, and chestnut, and it is recessive. This allele can also be called _d2_ or _d_.
 
 The dun allele (D) is the wild type allele. Before horses were domesticated, they were dun. The dun allele makes bay dun, red dun, and grullo colors.
 
