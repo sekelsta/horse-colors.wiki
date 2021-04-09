@@ -76,7 +76,7 @@ One copy of cream with one copy of pearl makes a light color that can be hard to
 
 <img src="https://i.imgur.com/C5aFmiu.png" alt="black cream pearl" width="300"/>
 
-**Pseudo-cremello**, also called **palomino pearl** (Cr/prl on a bay background):
+**Pseudo-cremello**, also called **palomino pearl** (Cr/prl on a chestnut background):
 
 <img src="https://i.imgur.com/oEtJPyx.png" alt="chestnut cream pearl" width="300"/>
 
