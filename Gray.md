@@ -10,6 +10,8 @@ _g_: Not gray, recessive
 
 Homozygous gray horses (those with G/G) turn white faster and are more likely to develop melanomas, as described [here](https://www.nature.com/articles/ng.185).
 
+<img src="https://i.imgur.com/ZpktMrR.gif" alt="gif of horses graying" width="500"/>
+
 ### Equine melanoma
 
 The gene for the gray coat color also causes equine melanoma. Equine melanoma associated with the gray gene is typically more benign than in humans, and tends to make annoying lumps. In game, this just decreases max health by a small amount. As the horse gets older there is a chance the melanoma could turn malignant, but Minecraft does not have old age so this will not happen in game. Some gray breeds are more likely to be affected than others, with breeds that gray out faster and more completely having a higher rate of melanomas, so there's thought to be some sort of genetic component other than just the gray gene. So far it seems that having two copies of gray is worse than just one. Other, hidden, risk factors are also heritable in game.
