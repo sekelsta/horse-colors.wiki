@@ -5,7 +5,7 @@ Silver dapple can also cause MCOA (multiple congenital eye abnormalities). Horse
 More info: [Examining eye issues in silver dapple horses](https://thehorse.com/149016/examining-eye-issues-in-silver-dapple-horses/)
 
 <table>
-  <caption> Silver Dapple Alleles
+  <caption> Silver Dapple Gene
   <thead>
     <td colspan="1"></td>
     <th scope="col">Chestnut background (e/e)</th>
