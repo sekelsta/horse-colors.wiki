@@ -15,17 +15,17 @@ More info: [Examining eye issues in silver dapple horses](https://thehorse.com/1
   <tbody>
     <tr>
       <th scope="row">Wild type (z/z)</th>
-      <td><img src="https://i.imgur.com/20gWzNU.png" alt="chestnut" width="300"/><br>Chestnut</td>
+      <td><img src="https://i.imgur.com/20gWzNU.png" alt="chestnut" width="300"/><br>Chestnut or sorrel</td>
       <td><img src="https://i.imgur.com/rSOkoFk.png" alt="bay" width="300"/><br>Bay</td>
       <td><img src="https://i.imgur.com/bgoOuL5.png" alt="black" width="300"/><br>Black</td>
     </tr>
     <tr>
       <th scope="row">Silver (Z/Z or Z/z)</th>
       <td>
-<img src="https://i.imgur.com/myA3T2E.png" alt="chestnut carrying silver" width="300"/><br>Chestnut</td>
+<img src="https://i.imgur.com/myA3T2E.png" alt="chestnut carrying silver" width="300"/><br>Chestnut or sorrel</td>
       <td>
-<img src="https://i.imgur.com/6ZJYwjI.png" alt="bay silver" width="300"/><br>Bay Silver or Red Silver</td>
-      <td><img src="https://i.imgur.com/PHrdgHM.png" alt="black silver" width="300"/><br>Black Silver, Chocolate, or Silver Dapple</td>
+<img src="https://i.imgur.com/6ZJYwjI.png" alt="bay silver" width="300"/><br>Bay silver or red silver</td>
+      <td><img src="https://i.imgur.com/PHrdgHM.png" alt="black silver" width="300"/><br>Black silver, chocolate, or silver dapple</td>
     </tr>
   </tbody>
 </table>
