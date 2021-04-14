@@ -2,53 +2,53 @@ Dun is typically considered a dilution gene, but technically it is the wild type
 
 The dun gene has three alleles:
 
-_D_: Dun, dominant. This makes the horse lighter in color but with a dark stripe down the back.
+_D_: Dun, dominant. This makes the horse lighter in color but with a dark stripe down the back. The dun allele is the wild type allele. Before horses were domesticated, they were dun.
 
-_nd1_: Non-dun 1. This gives the horse the dark dorsal stripe but the color is still dark. It is dominant over _nd2_ and recessive to _D_. This allele can also be called _d1_.
+_nd1_: Non-dun 1. The nd1 allele removes the light color seen on dun horses, but keeps the primitive markings such as the stripe down the back.  It is dominant over _nd2_ and recessive to _D_. This allele can also be called _d1_. Non-dun 1 became common shortly after horses were domesticated, but is not found as often now.
 
-_nd2_: Non-dun 2. This makes darker colors such as bay, black, and chestnut, and it is recessive. This allele can also be called _d2_ or _d_.
+_nd2_: Non-dun 2. The nd2 allele completely removes the dun color, and is recessive. This is the most common allele of the dun gene found in modern horses. You can think of it as the normal, boring version of the gene, like you would see in most bay, black, and chestnut horses. This allele can also be called _d2_ or _d_.
 
-The dun allele (D) is the wild type allele. Before horses were domesticated, they were dun. The dun allele makes bay dun, red dun, and grullo colors.
+<table>
+  <caption> Dun Gene
+  <thead>
+    <td colspan="1"></td>
+    <th scope="col">Chestnut background (e/e)</th>
+    <th scope="col">Bay background (E/_ A/_)</th>
+    <th scope="col">Black background (E/_ a/a)</th>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Wild type (D/_)</th>
+      <td><img src="https://i.imgur.com/aBC2MZ3.png" alt="red dun (chestnut with dun)" width ="300"/><br>Red dun</td>
+      <td><img src="https://i.imgur.com/ieKg489.png" alt="bay dun" width ="300"/><br>Bay dun or yellow dun</td>
+      <td><img src="https://i.imgur.com/uLLYkGb.png" alt="grullo (black with dun)" width ="300"/><br>Grullo, mouse dun, or blue dun</td>
+    </tr>
+    <tr>
+      <th scope="row">Non-dun with primitive markings (nd1/nd1 or nd1/nd2)</th>
+      <td>
+<img src="https://i.imgur.com/44LV5q5.png" alt="chestnut nd1" width ="300"/><br>Chestnut with primitive markings</td>
+      <td>
+<img src="https://i.imgur.com/lBPZsHG.png" alt="bay nd1" width ="300"/><br>Bay with primitive markings</td>
+      <td><img src="https://i.imgur.com/dfZaY2A.png" alt="black nd1" width ="300"/><br>Black with primitive markings</td>
+    </tr>
+    <tr>
+      <th scope="row">Non-dun (nd2/nd2)</th>
+      <td>
+<img src="https://i.imgur.com/20gWzNU.png" alt="chestnut (nd2)" width ="300"/><br>Chestnut</td>
+      <td>
+<img src="https://i.imgur.com/rSOkoFk.png" alt="bay (nd2)" width ="300"/><br>Bay</td>
+      <td><img src="https://i.imgur.com/bgoOuL5.png" alt="black (nd2)" width ="300"/><br>Black</td>
+    </tr>
+  </tbody>
+</table>
 
-**Bay dun**, also called **yellow dun** (_D_ on a bay background, i.e. the horse has the alleles needed for bay except at the dun gene which has at least one _D_ allele):
+Some notes on how things are said in the table above:
 
-<img src="https://i.imgur.com/ieKg489.png" alt="bay dun" width ="300"/>
+[color] background means any genes not specified are those that the given color would have
 
-**Grullo**, also called **mouse dun**  or **blue dun** (_D_ on a black background):
+An underscore for an allele means the allele can be anything. So D/_ means it can be D/D, D/nd1, or D/nd2.
 
-<img src="https://i.imgur.com/uLLYkGb.png" alt="grullo (black with dun)" width ="300"/>
 
-**Red dun** (_D_ on a chestnut background):
-
-<img src="https://i.imgur.com/aBC2MZ3.png" alt="red dun (chestnut with dun)" width ="300"/>
-
-The nd1 allele removes the light color seen on dun horses, but keeps the primitive markings such as the stripe down the back. This allele became common shortly after horses were domesticated, but is not found as often now.
-
-**Bay with primitive markings** (_nd1_ on a bay background):
-
-<img src="https://i.imgur.com/lBPZsHG.png" alt="bay nd1" width ="300"/>
-
-**Black with primitive markings** (_nd1_ on a black background):
-
-<img src="https://i.imgur.com/dfZaY2A.png" alt="black nd1" width ="300"/>
-
-**Chestnut with primitive markings** (_nd1_ on a chestnut background):
-
-<img src="https://i.imgur.com/44LV5q5.png" alt="chestnut nd1" width ="300"/>
-
-The nd2 allele completely removes the dun color. This is the most common allele of the dun gene found in modern horses. You can think of it as the normal, boring version of the gene, like you would see in most bay, black, and chestnut horses.
-
-**Bay** (both dun alleles are _nd2_):
-
-<img src="https://i.imgur.com/rSOkoFk.png" alt="bay (nd2)" width ="300"/>
-
-**Black** (both dun alleles are _nd2_):
-
-<img src="https://i.imgur.com/bgoOuL5.png" alt="black (nd2)" width ="300"/>
-
-**Chestnut** (both dun alleles are _nd2_):
-
-<img src="https://i.imgur.com/20gWzNU.png" alt="chestnut (nd2)" width ="300"/>
 
 ### Further Reading
 * [Wikipedia](https://en.wikipedia.org/wiki/Dun_gene)
