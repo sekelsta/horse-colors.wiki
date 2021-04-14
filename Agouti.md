@@ -17,3 +17,25 @@ Seal brown describes horses which appear nearly black but have some red pigment 
 Wild bay describes horses which are like bay but have very little black pigment on the legs, usually only around the fetlock. Some think wild bay is also caused by a variant of agouti called _A<sup>+</sup>_.
 
 Genetic testing of a wild bay or seal brown horse will show _A_. This does not necessarily mean that they really have the same agouti allele as bay horses, only that if there is a difference we don't yet know what it is. Testing can recognize _a_, and then anything else is assumed to be _A_.
+
+
+<table>
+  <caption> Agouti Gene
+  <thead>
+    <td colspan="1"></td>
+    <th scope="col">Extension (E/_)</th>
+    <th scope="col">Non-extension (e/e)</th>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Agouti (A/_)</th>
+      <td><img src="https://i.imgur.com/rSOkoFk.png" alt="bay" width="300"/><br>Bay</td>
+      <td><img src="https://i.imgur.com/20gWzNU.png" alt="chestnut" width="300"/><br>Chestnut or sorrel</td>
+    </tr>
+    <tr>
+      <th scope="row">Non-agouti (a/a)</th>
+      <td><img src="https://i.imgur.com/bgoOuL5.png" alt="black" width="300"/><br>Black</td>
+      <td><img src="https://i.imgur.com/20gWzNU.png" alt="chestnut" width="300"/><br>Chestnut or sorrel</td>
+    </tr>
+  </tbody>
+</table>
