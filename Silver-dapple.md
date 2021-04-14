@@ -4,30 +4,28 @@ Silver dapple can also cause MCOA (multiple congenital eye abnormalities). Horse
 
 More info: [Examining eye issues in silver dapple horses](https://thehorse.com/149016/examining-eye-issues-in-silver-dapple-horses/)
 
-**Bay** horses have two copies of the wild type allele (z/z):
-
-<img src="https://i.imgur.com/rSOkoFk.png" alt="bay" width="300"/>
-
-With at least one silver allele, bay turns into a **bay silver**, also called **red silver** (Z/Z or Z/z):
-
-<img src="https://i.imgur.com/6ZJYwjI.png" alt="bay silver" width="300"/>
-
-**Black** horses have two copies of the wild type allele (z/z):
-
-<img src="https://i.imgur.com/bgoOuL5.png" alt="black" width="300"/>
-
-With at least one silver allele, that black becomes a **black silver**, also called **chocolate** or **silver dapple** (Z/Z or Z/z):
-
-<img src="https://i.imgur.com/PHrdgHM.png" alt="black silver" width="300"/>
-
-Because silver dapple only affects black pigment and not red, a horse can be **chestnut** no matter what alleles of the silver gene it has.
-
-Here's a chestnut with the wild type allele (z/z):
-
-<img src="https://i.imgur.com/20gWzNU.png" alt="chestnut" width="300"/>
-
-And here's a chestnut with the silver allele (Z/Z or Z/z):
-
-<img src="https://i.imgur.com/myA3T2E.png" alt="chestnut carrying silver" width="300"/>
-
-Both are ordinary looking chestnuts.
+<table>
+  <caption> Silver Dapple Alleles
+  <thead>
+    <td colspan="1"></td>
+    <th scope="col">Chestnut background (e/e)</th>
+    <th scope="col">Bay background (E/_ A/_)</th>
+    <th scope="col">Black background (E/_ a/a)</th>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Wild type (z/z)</th>
+      <td><img src="https://i.imgur.com/20gWzNU.png" alt="chestnut" width="300"/><br>Chestnut</td>
+      <td><img src="https://i.imgur.com/rSOkoFk.png" alt="bay" width="300"/><br>Bay</td>
+      <td><img src="https://i.imgur.com/bgoOuL5.png" alt="black" width="300"/><br>Black</td>
+    </tr>
+    <tr>
+      <th scope="row">Silver (Z/Z or Z/z)</th>
+      <td>
+<img src="https://i.imgur.com/myA3T2E.png" alt="chestnut carrying silver" width="300"/><br>Chestnut</td>
+      <td>
+<img src="https://i.imgur.com/6ZJYwjI.png" alt="bay silver" width="300"/><br>Bay Silver or Red Silver</td>
+      <td><img src="https://i.imgur.com/PHrdgHM.png" alt="black silver" width="300"/><br>Black Silver, Chocolate, or Silver Dapple</td>
+    </tr>
+  </tbody>
+</table>
