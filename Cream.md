@@ -6,10 +6,6 @@ The cream locus has instructions on how to make a protein called MATP. Variants 
 
 This allele series has a complicated dominance relationship. Cream (Cr) is incompletely dominant over the wild type allele (+), meaning a horse with Cr/+ (e.g. a palomino) looks in between a horse with +/+ (e.g. a chestnut) and a horse with Cr/Cr (e.g. a cremello). Pearl is recessive to the wild type allele. That means a horse with +/prl looks just like a horse with +/+, but in a horse with prl/prl the pearl is visible. But cream and pearl together can make a horse that looks similar to a double dilute cream. Snowdrop is recessive to the wild type. Because it is so rare, it's not known how it interacts with cream or pearl.
 
-The wild type allele (+) makes bay, black, and chestnut coats.
-
-A single copy of cream lightens the coppery red color to gold, but barely changes the black color. This makes buckskin, smoky black, and palomino.
-
 <table>
   <caption> Cream Gene
   <thead>
@@ -31,52 +27,38 @@ A single copy of cream lightens the coppery red color to gold, but barely change
       <td><img src="https://i.imgur.com/CyRcv4F.png" alt="buckskin" width="300"/><br>Buckskin</td>
       <td><img src="https://i.imgur.com/B4RQEpW.png" alt="smoky black" width="300"/><br>Smoky black</td>
     </tr>
+    <tr>
+      <th scope="row">Double Dilute Cream (Cr/CR)</th>
+      <td><img src="https://i.imgur.com/mFDpk3R.png" alt="cremello" width="300"/><br>Cremello</td>
+      <td><img src="https://i.imgur.com/Yvm6NiT.png" alt="perlino" width="300"/><br>Perlino</td>
+      <td><img src="https://i.imgur.com/HQtunVL.png" alt="smoky cream" width="300"/><br>Smoky Cream</td>
+    </tr>
+    <tr>
+      <th scope="row">Pearl (prl/prl)</th>
+      <td><img src="https://i.imgur.com/nkA6F17.png" alt="chestnut pearl" width="300"/><br>Chestnut pearl or apricot</td>
+      <td><img src="https://i.imgur.com/QLQjNti.png" alt="bay pearl" width="300"/><br>Bay pearl</td>
+      <td><img src="https://i.imgur.com/uUhPCDn.png" alt="black pearl" width="300"/><br>Black pearl</td>
+    </tr>
+    <tr>
+      <th scope="row">Cream pearl (Cr/prl)</th>
+      <td><img src="https://i.imgur.com/oEtJPyx.png" alt="chestnut cream pearl" width="300"/><br>Pseudocremello or palomino pearl</td>
+      <td><img src="https://i.imgur.com/c8fFHT6.png" alt="bay cream pearl" width="300"/><br>Pseudoperlino or buckskin pearl</td>
+      <td><img src="https://i.imgur.com/C5aFmiu.png" alt="black cream pearl" width="300"/><br>Pseudo-smoky cream or smoky black pearl</td>
+    </tr>
   </tbody>
 </table>
 
 
+The wild type allele (+) makes bay, black, and chestnut coats.
 
-A horse with two copies of the cream allele is called a double dilute cream. They tend to be a very light color. The double dilute colors are perlino, somky cream, and cremello.
+A single copy of cream lightens the coppery red color to gold, but barely changes the black color. This makes buckskin, smoky black, and palomino.
 
-**Perlino** comes from two copies of cream (Cr/Cr) on a bay background:
-
-<img src="https://i.imgur.com/Yvm6NiT.png" alt="perlino" width="300"/>
-
-**Smoky cream** comes from two copies of cream (Cr/Cr) on a black background:
-
-<img src="https://i.imgur.com/HQtunVL.png" alt="smoky cream" width="300"/>
-
-And **cremello** comes from two copies of cream on a chestnut background:
-
-<img src="https://i.imgur.com/mFDpk3R.png" alt="cremello" width="300"/>
+A horse with two copies of the cream allele is called a double dilute cream. They tend to be a very light color. The double dilute colors are perlino, smoky cream, and cremello.
 
 The pearl allele is recessive, so horses with only one copy of pearl (+/prl) carry pearl but look the same as horses without it (+/+). Two copies (prl/prl) are needed for pearl to show.
 
-**Bay pearl** (prl/prl on a bay background):
-
-<img src="https://i.imgur.com/QLQjNti.png" alt="bay pearl" width="300"/>
-
-**Black pearl** (prl/prl on a black background):
-
-<img src="https://i.imgur.com/uUhPCDn.png" alt="black pearl" width="300"/>
-
-**Chestnut pearl**, also called **apricot** (prl/prl on a chestnut background):
-
-<img src="https://i.imgur.com/nkA6F17.png" alt="chestnut pearl" width="300"/>
-
 One copy of cream with one copy of pearl makes a light color that can be hard to tell apart from the double dilute creams. This is called a pseudo-double dilute, meaning "fake double dilute".
 
-**Pseudo-perlino**, also called **buckskin pearl** (Cr/prl on a bay background):
-
-<img src="https://i.imgur.com/c8fFHT6.png" alt="bay cream pearl" width="300"/>
-
-**Pseudo smoky cream**, also called **smoky black pearl** (Cr/prl on a black background):
-
-<img src="https://i.imgur.com/C5aFmiu.png" alt="black cream pearl" width="300"/>
-
-**Pseudo-cremello**, also called **palomino pearl** (Cr/prl on a chestnut background):
-
-<img src="https://i.imgur.com/oEtJPyx.png" alt="chestnut cream pearl" width="300"/>
 
 The last allele this mod includes is snowdrop.
 
