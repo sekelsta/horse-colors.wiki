@@ -8,35 +8,33 @@ This allele series has a complicated dominance relationship. Cream (Cr) is incom
 
 The wild type allele (+) makes bay, black, and chestnut coats.
 
-**Bay**:
-
-<img src="https://i.imgur.com/rSOkoFk.png" alt="bay" width="300"/>
-
-**Black**:
-
-<img src="https://i.imgur.com/bgoOuL5.png" alt="black" width="300"/>
-
-**Chestnut**:
-
-<img src="https://i.imgur.com/20gWzNU.png" alt="chestnut" width="300"/>
-
 A single copy of cream lightens the coppery red color to gold, but barely changes the black color. This makes buckskin, smoky black, and palomino.
 
-**Buckskin** from one copy of cream on a bay background (meaning cream is Cr/+ while the other genes have the alleles needed for bay):
+<table>
+  <caption> Cream Gene
+  <thead>
+    <td colspan="1"></td>
+    <th scope="col">Chestnut background (e/e)</th>
+    <th scope="col">Bay background (E/_ A/_)</th>
+    <th scope="col">Black background (E/_ a/a)</th>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Wild type (+/+)</th>
+      <td><img src="https://i.imgur.com/20gWzNU.png" alt="chestnut" width="300"/><br>Chestnut or sorrel</td>
+      <td><img src="https://i.imgur.com/rSOkoFk.png" alt="bay" width="300"/><br>Bay</td>
+      <td><img src="https://i.imgur.com/bgoOuL5.png" alt="black" width="300"/><br>Black</td>
+    </tr>
+    <tr>
+      <th scope="row">Single Cream (Cr/+)</th>
+      <td><img src="https://i.imgur.com/Ls0rJpq.png" alt="palomino" width="300"/><br>Palomino</td>
+      <td><img src="https://i.imgur.com/CyRcv4F.png" alt="buckskin" width="300"/><br>Buckskin</td>
+      <td><img src="https://i.imgur.com/B4RQEpW.png" alt="smoky black" width="300"/><br>Smoky black</td>
+    </tr>
+  </tbody>
+</table>
 
-<img src="https://i.imgur.com/CyRcv4F.png" alt="buckskin" width="300"/>
 
-In older literature buckskin was also used for [[dun]] horses (with the stripe down the back), but nowadays that is avoided.
-
-One copy of cream (Cr/+) on a black background has very little effect:
-
-<img src="https://i.imgur.com/B4RQEpW.png" alt="smoky black" width="300"/>
-
-The color is called **smoky black**, and it is hard to tell apart from regular black.
-
-**Palomino** comes from one copy of cream (Cr/+) on a chestnut background:
-
-<img src="https://i.imgur.com/Ls0rJpq.png" alt="palomino" width="300"/>
 
 A horse with two copies of the cream allele is called a double dilute cream. They tend to be a very light color. The double dilute colors are perlino, somky cream, and cremello.
 
