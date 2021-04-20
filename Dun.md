@@ -8,6 +8,8 @@ _nd1_: Non-dun 1. The nd1 allele removes the light color seen on dun horses, but
 
 _nd2_: Non-dun 2. The nd2 allele completely removes the dun color, and is recessive. This is the most common allele of the dun gene found in modern horses. You can think of it as the normal, boring version of the gene, like you would see in most bay, black, and chestnut horses. This allele can also be called _d2_ or _d_.
 
+Note grullo and grulla are pronounced "GREW-yo" and "GREW-ya".
+
 <table>
   <caption> Dun Gene
   <thead>
@@ -21,7 +23,7 @@ _nd2_: Non-dun 2. The nd2 allele completely removes the dun color, and is recess
       <th scope="row">Wild type (D/_)</th>
       <td><img src="https://i.imgur.com/aBC2MZ3.png" alt="red dun (chestnut with dun)" width ="300"/><br>Red dun</td>
       <td><img src="https://i.imgur.com/ieKg489.png" alt="bay dun" width ="300"/><br>Bay dun or yellow dun</td>
-      <td><img src="https://i.imgur.com/uLLYkGb.png" alt="grullo (black with dun)" width ="300"/><br>Grullo, mouse dun, or blue dun</td>
+      <td><img src="https://i.imgur.com/uLLYkGb.png" alt="grullo (black with dun)" width ="300"/><br>Grullo/grulla, mouse dun, or blue dun</td>
     </tr>
     <tr>
       <th scope="row">Non-dun with primitive markings (nd1/nd1 or nd1/nd2)</th>
