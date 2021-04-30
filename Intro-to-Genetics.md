@@ -17,6 +17,8 @@ DNA forms chains of letters that are very, very long. Think 100 million letters 
 
 <sup>(Image based on [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gen_norsk.png))</sup>
 
+At least, it usually has a single strand of DNA. While a chromosome is copying itself, it can have two identical strands. That's when it makes the familiar X shape.
+
 # Gene
 A gene is the DNA used as instructions on how to make a particular protein. Proteins are well known for their role in muscles, but they actually do much more. Almost everything your body needs to get done, it uses proteins to do. Each different type of protein is made using the instructions from its gene.
 
@@ -47,7 +49,7 @@ When deciding what to call an allele, the most important thing is that someone r
 
 # Inheritance
 
-In general, an animal has two copies of each gene. One came from its mother, and the other came from its father. When it has children, it randomly chooses one of the two copies to pass on to each child.
+In general, an animal has two copies of each gene. One came from its mother, and the other came from its father. When it has children, it randomly chooses one of the two copies to pass on to each child. 
 
 Each copy of the gene is made of a particular sequence of letters, that is, each copy is one allele. For instance, each copy of the horse's agouti gene can be either the **A** allele or the **a** allele. So a horse can have A/A, A/a, or a/a. Order doesn't matter; a/A is the same as A/a.
 
