@@ -22,6 +22,8 @@ Gene names and allele numbers:
 * LCORL (0, 1)
 * HMGA2 (0, 1)
 * mushroom (0, 1)
+* tiger_eye (0, 1)
+* champagne (0, 1)
 
 Use _only_ those numbers with those genes. Any other numbers may cause issues.
 
