@@ -3,7 +3,7 @@
 
 **Navigating directly**
 
-Alternately, you can navigate to the file directly. The path will depend on your system, and you still need to have started up Minecraft with the mod installed at least once to generate the initial config file.
+The path to the file will depend on your system, and you still need to have started up Minecraft with the mod installed at least once to generate the initial config file.
 
 Linux: ~/.minecraft/config
 
