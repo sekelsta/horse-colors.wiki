@@ -1,6 +1,38 @@
 ## Single player
+### Finding the configuration file
+
+**Navigating directly**
+
+Alternately, you can navigate to the file directly. The path will depend on your system, and you still need to have started up Minecraft with the mod installed at least once to generate the initial config file.
+
+Linux: ~/.minecraft/config
+
+Windows: %appdata%\.minecraft\config
+
+Mac: ~/Library/Application Support/minecraft/config
+
+**From Minecraft**
+
+Start up modded Minecraft. From the main menu, select Mods -> Open mods folder.
+
+<img src="https://i.imgur.com/b8UOoyS.png" width="800"/>
+
+That should take you to the mods folder:
+
+<img src="https://i.imgur.com/AwiMKWI.png" width="800"/>
+
+Go one folder up to get to the .minecraft folder. Inside there should be a folder named config.
+
+<img src="https://i.imgur.com/VHeuAy5.png" width="800"/>
+
+Inside the config folder:
+
+<img src="https://i.imgur.com/VLLdDr8.png" width="800"/>
+
+For **Minecraft 1.13+** the config file will be named **horse_colors-common.toml**, or for **Minecraft 1.12** it will be named **horse_colors.cfg**. Close Minecraft before editing the file.
+
 ### Editing the configuration file
-Find the config file (see below) and close Minecraft if it's open. Open the config file using a text editor such as notepad (Windows), Text Edit (Mac), or gedit (some Linux). It needs to be a text editor, not a word editor. Then edit it to change the options, save, and start up Minecraft.
+Find the config file (see above) and close Minecraft if it's open. Open the config file using a text editor such as notepad (Windows), Text Edit (Mac), or gedit (some Linux). It needs to be a text editor, not a word editor. Then edit it to change the options, save, and start up Minecraft.
 
 Within the config file, some lines will start with a hash and some will have an equals sign. The ones that start with a hash are comments for you to read, describing the option below them. The computer reads what comes after the equals sign. For instance you might see:
 
@@ -14,27 +46,25 @@ Then to enable genders, you could change it so it reads:
 
 Be careful to follow the format exactly. For instance, typing `True` instead of `true` will confuse it and make the game crash. If this happens, or for any other reason you want to restore the default settings, just delete the config file and a new one will be generated.
 
-<sub>If you want to be super fancy - and this is totally not required! - you could install [Atom](https://atom.io/) for your text editor. Then when you edit, different parts of the text will be different colors depending on what they're for. The default color theme shows values you can change in orange, syntax mistakes in white, and other stuff that you shouldn't change in other colors.</sub>
+In Windows, choosing to open with Notepad:
+
+<img src="https://i.imgur.com/ZyhFIPN.png" width="300"/>
+
+Editing with notepad:
+
+<img src="https://i.imgur.com/bVeM8IO.png" width="800"/>
+
+#### Fancy bonus
+
+If you want to be super fancy - and this is totally not required! - you could install [Atom](https://atom.io/) for your text editor. Then when you edit, different parts of the text will be different colors depending on what they're for. The default color theme shows values you can change in orange, syntax mistakes in white, and other stuff that you shouldn't change in other colors.
+
+<img src="https://i.imgur.com/7xTJLJm.png" width="800"/>
 
 **Alternately on Minecraft 1.12**
 
 Start up Minecraft. From the main menu, click Mods -> Realistic Horse Genetics -> Config. Pick a category and you'll see options you can change. Mouse over the options' names to get a description of what they do. Some options won't take effect until you restart Minecraft.
 
-### Finding the configuration file
 
-**From Minecraft**
-
-Start up modded Minecraft. From the main menu, select Mods -> Open mods folder. Go one folder up, then look for a folder named "config". Open that, and inside there should be a file named horse_colors-common.toml (if on Minecraft 1.13+) or horse_colors.cfg (if on Minecraft 1.12). Close Minecraft before editing the file.
-
-**Navigating directly**
-
-Alternately, you can navigate to the file directly. The path will depend on your system, and you still need to have started up Minecraft with the mod installed at least once to generate the initial config file.
-
-Linux: ~/.minecraft/config
-
-Windows: %appdata%\.minecraft\config
-
-Mac: ~/Library/Application Support/minecraft/config
 
 ## LAN multiplayer
 If playing together over LAN, make sure everyone has the same config settings. Other than that, it's the same as single-player.
