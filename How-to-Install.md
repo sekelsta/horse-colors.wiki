@@ -1,6 +1,6 @@
 If this is your first mod, you may want to know how exactly to get it working. First off, like other mods, this is written in Java and requires the Java edition of Minecraft. As it is a Forge mod, it also requires Minecraft Forge.
 
-# Installing Minecraft Forge
+## Installing Minecraft Forge
 This is the Forge website: [files.minecraftforge.net/](files.minecraftforge.net/)
 
 On the left sidebar, you can pick a Minecraft version (e.g. 1.12.2, 1.15.2, 1.16.5). By default, the most recent stable version will be selected.
@@ -11,7 +11,7 @@ Once the file is downloaded, you will need to run it with Java. Double-clicking 
 
 Forge may take some time to install. Once it's done, the Minecraft launcher should include an option to launch with Forge. Try it out once to make sure everything's working, and doing this will also let Forge set up some final stuff like the mods folder.
 
-# Installing a mod
+## Installing a mod
 First, download the mod from a reputable website. [Curseforge](https://www.curseforge.com/minecraft/mc-mods?filter-game-version=&filter-sort=4) and [Planet Minecraft](https://www.planetminecraft.com/) are both safe places to find mods, however other websites ([list here](https://stopmodreposts.org/sites.html)) will sometimes give you malware, so be careful.
 
 Next, find your mods folder. One way is to start up Minecraft, click "Mods", and then click "Open mods folder". Or, you can go navigate there directly. The default location depending on operating system is:
