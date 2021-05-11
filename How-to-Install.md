@@ -1,0 +1,25 @@
+If this is your first mod, you may want to know how exactly to get it working. First off, like other mods, this is written in Java and requires the Java edition of Minecraft. As it is a Forge mod, it also requires Minecraft Forge.
+
+# Installing Minecraft Forge
+This is the Forge website: [files.minecraftforge.net/](files.minecraftforge.net/)
+
+On the left sidebar, you can pick a Minecraft version (e.g. 1.12.2, 1.15.2, 1.16.5). By default, the most recent stable version will be selected.
+
+You can download either the latest or the recommended version, and you want the "Installer". When you click, it will take you to an advertisement. **Be careful! Do not click any Download button on the center of the page!** To leave the advertisement, click "SKIP" at the top right. That will begin your download.
+
+Once the file is downloaded, you will need to run it with Java. Double-clicking it may work, or there may be a right-click option to open with Java, otherwise from a terminal or command prompt the command `java -jar FILENAME` (but replace `FILENAME` with the actual file's name) will tell your computer to run it using Java. It should make a window asking if you want to install Forge for a client or server. Pick 'client', unless you're setting up a dedicated server.
+
+Forge may take some time to install. Once it's done, the Minecraft launcher should include an option to launch with Forge. Try it out once to make sure everything's working, and doing this will also let Forge set up some final stuff like the mods folder.
+
+# Installing a mod
+First, download the mod from a reputable website. [Curseforge](https://www.curseforge.com/minecraft/mc-mods?filter-game-version=&filter-sort=4) and [Planet Minecraft](https://www.planetminecraft.com/) are both safe places to find mods, however other websites ([list here](https://stopmodreposts.org/sites.html)) will sometimes give you malware, so be careful.
+
+Next, find your mods folder. One way is to start up Minecraft, click "Mods", and then click "Open mods folder". Or, you can go navigate there directly. The default location depending on operating system is:
+
+Linux: ~/.minecraft/mods
+
+Windows: %appdata%.minecraft\mods
+
+Mac: ~/Library/Application Support/minecraft/mods
+
+Once you've downloaded the mod and found your mods folder, you just need to move the mod from where the download put it (your Downloads folder, most likely) to the mods folder. Then the next time you start up Minecraft, you can check that it's installed correctly by clicking "Mods" and seeing if your mod is in the list.
