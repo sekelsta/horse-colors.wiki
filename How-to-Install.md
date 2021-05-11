@@ -14,7 +14,7 @@ Forge may take some time to install. Once it's done, the Minecraft launcher shou
 ## Installing a mod
 First, download the mod from a reputable website. [Curseforge](https://www.curseforge.com/minecraft/mc-mods?filter-game-version=&filter-sort=4) and [Planet Minecraft](https://www.planetminecraft.com/) are both safe places to find mods, however other websites ([list here](https://stopmodreposts.org/sites.html)) will sometimes give you malware, so be careful.
 
-Next, find your mods folder. One way is to start up Minecraft, click "Mods", and then click "Open mods folder". Or, you can go navigate there directly. The default location depending on operating system is:
+Next, find your mods folder. One way is to start up Minecraft, click "Mods", and then click "Open mods folder". Or, you can navigate there directly. The default location depending on operating system is:
 
 Linux: ~/.minecraft/mods
 
