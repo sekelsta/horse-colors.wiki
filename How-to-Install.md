@@ -12,7 +12,9 @@ Once the file is downloaded, you will need to run it with Java. Double-clicking 
 Forge may take some time to install. Once it's done, the Minecraft launcher should include an option to launch with Forge. Try it out once to make sure everything's working, and doing this will also let Forge set up some final stuff like the mods folder.
 
 ## Installing a mod
-First, download the mod from a reputable website. [Curseforge](https://www.curseforge.com/minecraft/mc-mods?filter-game-version=&filter-sort=4) and [Planet Minecraft](https://www.planetminecraft.com/) are both safe places to find mods, however other websites ([list here](https://stopmodreposts.org/sites.html)) will sometimes give you malware, so be careful.
+First, download the mod from a reputable website.
+[Here is the official page for Realistic Horse Genetics.](https://www.curseforge.com/minecraft/mc-mods/realistic-horse-genetics)
+If you want more mods, [Curseforge](https://www.curseforge.com/minecraft/mc-mods?filter-game-version=&filter-sort=4) and [Planet Minecraft](https://www.planetminecraft.com/) are both safe places to look, however other websites ([list here](https://stopmodreposts.org/sites.html)) will sometimes give you malware, so be careful.
 
 Next, find your mods folder. One way is to start up Minecraft, click "Mods", and then click "Open mods folder". Or, you can navigate there directly. The default location depending on operating system is:
 
@@ -23,3 +25,9 @@ Windows: %appdata%.minecraft\mods
 Mac: ~/Library/Application Support/minecraft/mods
 
 Once you've downloaded the mod and found your mods folder, you just need to move the mod from where the download put it (your Downloads folder, most likely) to the mods folder. Then the next time you start up Minecraft, you can check that it's installed correctly by clicking "Mods" and seeing if your mod is in the list.
+
+## Uninstalling a mod
+To uninstall a mod, simply remove it from your mods folder, either by deleting it or moving it somewhere else.
+
+## Updating a mod
+To update a mod, first download and install the new version, then uninstall the old version.
