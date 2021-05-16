@@ -1,3 +1,5 @@
+**tl;dr: Install forge, then download the mod and put it in your mods folder.**
+
 If this is your first mod, you may want to know how exactly to get it working. First off, like other mods, this is written in Java and requires the Java edition of Minecraft. As it is a Forge mod, it also requires Minecraft Forge.
 
 ## Installing Minecraft Forge
