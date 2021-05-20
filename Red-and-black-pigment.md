@@ -53,6 +53,8 @@ This is caused by a change to the signalling molecule produced by the _[[agouti]
 
 But wait, if agouti's signal says to make red, where does the signal to make black come from? That is actually another molecule called [MSH](https://en.wikipedia.org/wiki/Melanocyte-stimulating_hormone). MSH binds to extension's receptor and switches it to the ON mode. Agouti's signalling molecule works by blocking the receptor so that MSH can't bind to it, leaving it OFF. 
 
+Agouti's signalling molecule is produced on the horse's body, which tells it to be red. But it's not produced on the mane, tail, or lower legs, leaving them black.
+
 The functional version of agouti's molecule is produced by the _A_ allele of the _agouti_ gene. That's the one that interacts with the receptors as above. A mutation to _agouti_, the _a_ allele, has different instructions and the molecule they make doesn't work right. It can't tell extension's receptor to make red pigment, so only the signal to make black pigment is there. This can make horses that are black everywhere.
 
 What effect does agouti have on horses with a non-functional extension receptor (_e/e_ at _extension_)? Think about it. 
