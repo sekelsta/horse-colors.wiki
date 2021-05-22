@@ -1,19 +1,19 @@
 Extension is a coat color gene which affects the presence of black pigment in horses.
 
-Horses make two different types of pigments, red (pheomelanin) and black (eumelanin). The red pigment can make colors ranging from a light yellowish brown to a deep reddish brown, while the black pigment can make colors ranging from a dark chocolate brown to black. Extension decides whether the horse can make black pigment only in the skin or if it can also "extend" into the hair.
+Horses make two different types of pigments, [[red (pheomelanin) and black (eumelanin)|red and black pigment]]. The red pigment can make colors ranging from a light yellowish brown to a deep reddish brown, while the black pigment can make colors ranging from a dark chocolate brown to black. Extension decides whether the horse can make black pigment only in the skin or if it can also "extend" into the hair.
 
-There are two alleles to extension*, named e and E**. E is dominant, so a horse with the genotype EE or Ee will have black hairs. A horse with the genotype ee will only have red hairs.
+There are two alleles to extension*, named e and E**. E is dominant, so a horse with the genotype EE or Ee will have black hairs (and may also have red). A horse with the genotype ee will only have red hairs.
+
+<img src="https://i.imgur.com/UAtLeIZ.png" alt="extension agouti diagram" width=600/>
 
 EE or Ee: The horse is bay, black, or seal brown, or based on one of those colors
 
-<img src="https://i.imgur.com/KrewUvb.png" alt="bay" width="200"/><img src="https://i.imgur.com/HP23SeJ.png" alt="black" width="200"/><img src="https://i.imgur.com/vScZ6x7.png" alt="seal brown" width="200"/>
+<img src="https://i.imgur.com/rSOkoFk.png" alt="bay" width="300"/>
+<img src="https://i.imgur.com/bgoOuL5.png" alt="black" width="300"/>
 
 ee: The horse is chestnut or chestnut based (alternately called sorrel)
 
-
-<img src="https://i.imgur.com/alxb6Li.png" alt="chestnut" width="200"/>
-
-
+<img src="https://i.imgur.com/20gWzNU.png" alt="chestnut" width="300"/>
 
 *There is also another called e<sup>a</sup> which is effectively the same as e, except that genetic tests performed before 2000 when it was discovered may have mistaken it for E
 
