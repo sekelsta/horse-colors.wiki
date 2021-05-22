@@ -39,3 +39,5 @@ Genetic testing of a wild bay or seal brown horse will show _A_. This does not n
     </tr>
   </tbody>
 </table>
+
+<img src="https://i.imgur.com/UAtLeIZ.png" alt="extension agouti diagram" width=600/>
