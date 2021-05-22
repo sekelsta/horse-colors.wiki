@@ -2,7 +2,8 @@ This page lists the development status for each Minecraft version.
 
 | Minecraft version | New Features | Bug Fixes |
 | ----------------- | ------------ | --------- |
-| 1.16.3-5 | Yes | Yes |
+| 1.16.5 | Yes | Yes
+| 1.16.3-4 | No | No |
 | 1.16.1 | No | No |
 | 1.15.2 | No | Yes |
 | 1.14.4 | No | Major bugs only |
