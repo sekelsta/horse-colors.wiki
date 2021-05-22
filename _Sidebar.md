@@ -2,6 +2,7 @@
 * [[Breeding]]
 * [[Size]]
 * [[Intro to Genetics]]
+* [[Red and black pigment]]
 * [[Immune system]]
 ### Technical guides
 * [[How to install]]
