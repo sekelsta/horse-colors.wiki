@@ -19,13 +19,14 @@ Genes:
 * [[Gray]]
 * [[Cream]]
 * [[Silver dapple]]
+* [[Champagne]]
 * [[Tobiano]]
 * [[KIT (White)]]
 * [[Frame overo]]
 * [[MITF (Splashed white)]]
 * [[Leopard complex]]
-* [[Pattern 1]]
 * [[Mushroom]]
+* [[Tiger eye]]
 
 The background on where the different horse colors came from: [[Ancient horse colors]]
 
