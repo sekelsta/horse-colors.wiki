@@ -38,15 +38,21 @@ In a chestnut (or sorrel) horse, the fur everywhere is red, though the skin is s
 
 <img src="https://i.imgur.com/LYgjFTJ.png" alt="chestnut" width="600"/>
 
-The chestnut color is created by two copies of the _e_ allele at the _[[extension]]_ gene.
+Chestnut horses come from a mutation to the _extension_ gene.
 
 ### Black
 A black horse makes black pigment everywhere, in the fur all over the body as well as the skin.
 
 <img src="https://i.imgur.com/6eHvStR.png" alt="black" width="600"/>
 
-The black color comes from having two _a_ alleles of the  _[[agouti]]_ gene, and at least one _E_ allele at extension so as not to be chestnut.
+Black horses come from a mutation to the _agouti_ gene.
 
+## Overview
+The two genes _[[extension]]_ and _[[agouti]]_ control whether a horse is bay, chestnut, or black. 
+
+<img src="https://i.imgur.com/UAtLeIZ.png" alt="extension agouti diagram" width=600/>
+
+First, _extension_ separates "chestnut" (ee)  from "not chestnut" (EE or Ee). Then, if not chestnut, _agouti_ separates bay (AA or Aa) from black (aa).
 ## Biology
 Pigment cells can switch between making red pigment or making black pigment. The genes _extension_ and _agouti_ are part of the signalling system that decides which color to make.
 
