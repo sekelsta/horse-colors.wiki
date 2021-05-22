@@ -1,5 +1,7 @@
 Horses come in a wide variety of sizes, from tiny miniatures to giant drafts. 
 
+<img src="https://i.imgur.com/D2oWbJC.png" alt="horse sizes" width=600/>
+
 ### Effects of size
 
 Smaller horse can fit in smaller spaces (sometimes even on boats!), while larger horses can carry more and have a higher base health.
