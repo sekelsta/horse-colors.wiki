@@ -10,9 +10,9 @@ Mammals (such as horses) can make two types of pigment. One is a coppery reddish
   <tbody>
     <tr>
       <td><img src="https://i.imgur.com/lHm4Ooq.png" alt="pheomelanin" title="An inexact simulation of the range of colors pheomelanin (red pigment) can make in different concentrations." /><br>Range of color of red pigment (inexact simulation)<br>
-          <img src="https://i.imgur.com/LYgjFTJ.png" alt="chestnut" width="400" title="This chestnut horse's coat is colored by red pigment."/><br>This chestnut horse's fur has red pigment.</td>
+          <img src="https://i.imgur.com/LYgjFTJ.png" alt="chestnut" width="400"/><br>This chestnut horse's fur has red pigment.</td>
       <td><img src="https://i.imgur.com/vGPJb74.png" alt="eumelanin" title="An inexact simulation of the range of colors eumelanin (black pigment) can make in different concentrations."/><br>Range of color of black pigment (inexact simulation)<br>
-          <img src="https://i.imgur.com/6eHvStR.png" alt="black" width="400" title="This black horse is colored by black pigment."/><br>This black horse is colored by black pigment.</td>
+          <img src="https://i.imgur.com/6eHvStR.png" alt="black" width="400"/><br>This black horse is colored by black pigment.</td>
     </tr>
   </tbody>
 </table>
@@ -52,7 +52,7 @@ The two genes _[[extension]]_ and _[[agouti]]_ control whether a horse is bay, c
 
 <img src="https://i.imgur.com/UAtLeIZ.png" alt="extension agouti diagram" width=600/>
 
-First, _extension_ separates "chestnut" (ee)  from "not chestnut" (EE or Ee). Then, if not chestnut, _agouti_ separates bay (AA or Aa) from black (aa).
+First, _extension_ separates chestnut (ee)  from "not chestnut" (EE or Ee). Then, if not chestnut, _agouti_ separates bay (AA or Aa) from black (aa).
 ## Biology
 Pigment cells can switch between making red pigment or making black pigment. The genes _extension_ and _agouti_ are part of the signalling system that decides which color to make.
 
