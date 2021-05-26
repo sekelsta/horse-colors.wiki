@@ -38,14 +38,14 @@ In a chestnut (or sorrel) horse, the fur everywhere is red, though the skin is s
 
 <img src="https://i.imgur.com/LYgjFTJ.png" alt="chestnut" width="600"/>
 
-Chestnut horses come from a mutation to the _extension_ gene.
+The chestnut color comes from a variant of the _extension_ gene.
 
 ### Black
 A black horse makes black pigment everywhere, in the fur all over the body as well as the skin.
 
 <img src="https://i.imgur.com/6eHvStR.png" alt="black" width="600"/>
 
-Black horses come from a mutation to the _agouti_ gene.
+Black comes from a variant of the _agouti_ gene.
 
 ## Overview
 The two genes _[[extension]]_ and _[[agouti]]_ control whether a horse is bay, chestnut, or black. 
