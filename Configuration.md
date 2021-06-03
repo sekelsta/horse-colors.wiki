@@ -64,7 +64,8 @@ If you want to be super fancy - and this is totally not required! - you could in
 
 Start up Minecraft. From the main menu, click Mods -> Realistic Horse Genetics -> Config. Pick a category and you'll see options you can change. Mouse over the options' names to get a description of what they do. Some options won't take effect until you restart Minecraft.
 
-
+### Resetting the configuration to the default
+To change all configuration settings back to the default, simply delete the file. The next time you run modded Minecraft, it will be re-generated with the default settings.
 
 ## LAN multiplayer
 If playing together over LAN, make sure everyone has the same config settings. Other than that, it's the same as single-player.
