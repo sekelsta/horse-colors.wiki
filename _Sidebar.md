@@ -1,6 +1,7 @@
 ### [[Home]]
 * [[Breeding]]
 * [[Supported versions]]
+* [[Breeder's Guidebook]]
 ### Genetics theory
 * [[Intro to Genetics]]
 * [[Red and black pigment]]
