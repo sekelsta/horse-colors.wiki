@@ -1,4 +1,4 @@
-
+These are the color genes found in RHG.
 * [[Extension]]
 * [[Agouti]]
 * [[Dun]]
@@ -7,9 +7,9 @@
 * [[Silver dapple]]
 * [[Champagne]]
 * [[Tobiano]]
-* [[KIT (White)]]
+* [[KIT (White)]] (roan, sabino, and dominant white)
 * [[Frame overo]]
 * [[MITF (Splashed white)]]
-* [[Leopard complex]]
+* [[Leopard complex]] and Pattern 1
 * [[Mushroom]]
 * [[Tiger eye]]
