@@ -8,23 +8,7 @@
 * [[Ancient horse colors]]
 * [[Genetics concepts]]
 ### Practical genetics
-Color genes
-* [[Extension]]
-* [[Agouti]]
-* [[Dun]]
-* [[Gray]]
-* [[Cream]]
-* [[Silver dapple]]
-* [[Champagne]]
-* [[Tobiano]]
-* [[KIT (White)]]
-* [[Frame overo]]
-* [[MITF (Splashed white)]]
-* [[Leopard complex]]
-* [[Mushroom]]
-* [[Tiger eye]]
-
-Misc genetics
+* [[Color genes]]
 * [[Size]]
 * [[Immune system]]
 
