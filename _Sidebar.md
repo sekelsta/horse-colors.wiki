@@ -1,9 +1,9 @@
 ### [[Home]]
 * [[Breeding]]
 ### Genetics theory
-* [[Intro to Genetics]] - DNA, chromosomes, genes, alleles
-* [[Red and black pigment]] - _exention_ and _agouti_ interaction
-* [[Ancient horse colors]] - Origin of colors
+* [[Intro to Genetics]]
+* [[Red and black pigment]]
+* [[Ancient horse colors]]
 ### Practical genetics
 Color genes
 * [[Extension]]
