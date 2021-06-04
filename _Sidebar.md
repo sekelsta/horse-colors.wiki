@@ -1,5 +1,6 @@
 ### [[Home]]
 * [[Breeding]]
+* [[Supported versions]]
 ### Genetics theory
 * [[Intro to Genetics]]
 * [[Red and black pigment]]
