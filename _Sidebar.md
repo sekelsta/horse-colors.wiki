@@ -4,6 +4,7 @@
 * [[Intro to Genetics]]
 * [[Red and black pigment]]
 * [[Ancient horse colors]]
+* [[Genetics concepts]]
 ### Practical genetics
 Color genes
 * [[Extension]]
