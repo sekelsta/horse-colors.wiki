@@ -1,4 +1,4 @@
-Tiger eye affects only the eye color of horses. It makes them a sort of orange or amber, like the eyes of a tiger.
+Tiger eye affects only the eye color of horses. It makes them a sort of orange or amber color, like the eyes of a tiger.
 
 Tiger eye is recessive.
 
