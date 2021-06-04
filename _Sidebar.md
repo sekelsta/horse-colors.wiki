@@ -1,9 +1,9 @@
 ### [[Home]]
 * [[Breeding]]
 ### Genetics theory
-* [[Intro to Genetics]] - What is DNA, a gene, an allele, a chromosome?
-* [[Red and black pigment]] - How do the extension and agouti genes interact?
-* [[Ancient horse colors]] - Where did the different colors of horses come from?
+* [[Intro to Genetics]] - DNA, chromosomes, genes, alleles
+* [[Red and black pigment]] - _exention_ and _agouti_ interaction
+* [[Ancient horse colors]] - Origin of colors
 ### Practical genetics
 Color genes
 * [[Extension]]
