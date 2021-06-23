@@ -16,7 +16,7 @@ Forge may take some time to install. Once it's done, the Minecraft launcher shou
 ## Installing a mod
 First, download the mod from a reputable website.
 [Here is the official page for Realistic Horse Genetics.](https://www.curseforge.com/minecraft/mc-mods/realistic-horse-genetics)
-If you want more mods, [Curseforge](https://www.curseforge.com/minecraft/mc-mods) and [Planet Minecraft](https://www.planetminecraft.com/) are both safe places to look, however other websites ([list here](https://stopmodreposts.org/sites.html)) will sometimes give you malware, so be careful.
+If you want more mods, [Curseforge](https://www.curseforge.com/minecraft/mc-mods), [Planet Minecraft](https://www.planetminecraft.com/), and [Modrinth](https://www.modrinth.com/mods) are safe places to look, however other websites ([list here](https://stopmodreposts.org/sites.html)) will sometimes give you malware, so be careful.
 
 Next, find your mods folder. One way is to start up Minecraft, click "Mods", and then click "Open mods folder". Or, you can navigate there directly. The default location depending on operating system is:
 
