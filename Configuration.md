@@ -1,3 +1,5 @@
+These instructions assume you are not using the Curseforge launcher
+
 ## Single player
 ### Finding the configuration file
 
