@@ -1,7 +1,7 @@
-These instructions assume you are not using the Curseforge launcher
-
 ## Single player
 ### Finding the configuration file
+
+These instructions assume you haven't used a launcher to install your mods. If you have, see [here](https://docs.mjrlegends.com/General%20Minecraft/config/) instead (and look for a file named horse_colors-common.toml).
 
 **Navigating directly**
 
