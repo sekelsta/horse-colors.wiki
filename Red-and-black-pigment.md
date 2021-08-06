@@ -82,3 +82,9 @@ Here's some examples of black horses:
  * [Black](https://commons.wikimedia.org/wiki/File:719_Dark_Ynte_neu.jpg)
  * [Black](https://commons.wikimedia.org/wiki/File:Garant.jpg)
  * [Sun-faded black](https://commons.wikimedia.org/wiki/File:Pict2634ka.jpg)
+
+## Further reading
+More than you ever wanted to know about melanin can be found from these articles:
+ * [Signaling Pathways in Melanogenesis](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4964517/) - Nice overview of elanocytes and melanin production. Includes diagrams.
+ * [Chemistry of mixed melanogenesis--pivotal roles of dopaquinone](https://onlinelibrary.wiley.com/doi/10.1111/j.1751-1097.2007.00238.x) - Lots of details about the chemistry for producing eumelanin and pheomelanin. Includes kinetic rate constants.
+ * [Impairment of mixed melanin-based pigmentation in parrots](https://journals.biologists.com/jeb/article/223/12/jeb225912/224581/Impairment-of-mixed-melanin-based-pigmentation-in) - Parrots do it differently, they have a different, brighter, pigment for red and don't bother with pheomelanin at all.
