@@ -1,4 +1,4 @@
-These are the color genes found in RHG.
+These are the testable color genes found in RHG.
 * [[Extension]]
 * [[Agouti]]
 * [[Dun]]
