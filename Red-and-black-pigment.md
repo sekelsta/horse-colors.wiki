@@ -85,6 +85,7 @@ Here's some examples of black horses:
 
 ## Further reading
  * [An energy-conserving hair reflectance model](http://www.eugenedeon.com/wp-content/uploads/2014/04/egsrhair.pdf) - The diagrams of eumelanin and pheomelanin color variation are based on the one here
+
 More than you ever wanted to know about melanin can be found from these articles:
  * [Signaling Pathways in Melanogenesis](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4964517/) - Nice overview of elanocytes and melanin production. Includes diagrams.
  * [Chemistry of mixed melanogenesis--pivotal roles of dopaquinone](https://onlinelibrary.wiley.com/doi/10.1111/j.1751-1097.2007.00238.x) - Lots of details about the chemistry for producing eumelanin and pheomelanin. Includes kinetic rate constants.
