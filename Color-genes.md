@@ -1,4 +1,6 @@
 These are the testable color genes found in RHG.
+
+### Horses
 * [[Extension]]
 * [[Agouti]]
 * [[Dun]]
@@ -13,3 +15,9 @@ These are the testable color genes found in RHG.
 * [[Leopard complex]] and Pattern 1
 * [[Mushroom]]
 * [[Tiger eye]]
+
+### Donkeys
+* [[Extension]]
+* [[Agouti]] (no light points)
+* [[KIT (White)]]
+* [[Albino]] (called the "Color" locus in other species)
