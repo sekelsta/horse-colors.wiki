@@ -25,3 +25,5 @@ ee: The horse is chestnut or chestnut based (alternately called sorrel)
 Donkeys have two known extension alleles, called E and e. At the molecular level these are not quite the same as E and e in horses, however visually they have the same effects.
 
 E can also be called E<sup>d</sup>, and e can also be called e<sup>d</sup>
+
+For more info see https://vgl.ucdavis.edu/test/red-factor-donkey
