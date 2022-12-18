@@ -3,7 +3,7 @@ Here are some genetics concepts found in Realistic Horse Genetics.
 ## Epistasis
 Epistatis is when one gene can hide the effects of another. For example, the _e_ allele of the [[extension]] gene is epistatic to the [[agouti]] gene. A horse with _E_ at extension will be either bay or black depending on its agouti gene, but a horse with two copies of _e_ will be chestnut regardless of what alleles it has at agouti. It is like the chestnut color from extension hides the bay or black color from agouti.
 
-## Chromosome linkage
+## Genetic linkage
 
 Some genes are found on the same chromosome, and are linked. That means that when a horse breeds, it is much more likely to pass on the same set of alleles that it got from its dam or sire, and much less likely to pass on one from the dam and one from the sire.
 
