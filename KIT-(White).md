@@ -1,4 +1,7 @@
-The KIT gene is responsible for white spotting, namely sabino and dominant white. Roan and tobiano are also located at or very near KIT, however [[tobiano]] is shown as a separate locus due to the crossover that has occurred with W20.
+The KIT gene is responsible for various white spotting (pinto) patterns.
+
+### Horses
+In horses, KIT variants cause sabino and dominant white. Roan and tobiano are also located at or very near KIT, however [[tobiano]] is shown as a separate locus due to the crossover that has occurred with W20.
 
 Here are the alleles you might see at KIT:
 * **+** - This is the wildtype, and makes solid colored horses.
@@ -52,3 +55,13 @@ The KIT gene is physically very near to the [[tobiano]] inversion, and it is lik
     </tr>
   </tbody>
 </table>
+
+### Donkeys
+In donkeys, KIT is responsible for white spotting and dominant white. The possible alleles are:
+* **+** - Wildtype (normal)
+* WS - White spotting
+* W - Dominant white
+
+WS can also be called W<sup>s</sup>
+
+For more info see https://vgl.ucdavis.edu/test/dominant-white-donkey
