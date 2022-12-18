@@ -25,7 +25,7 @@ Gene names and allele numbers:
 * tiger_eye (0, 1)
 * champagne (0, 1)
 
-Use _only_ those numbers with those genes. Any other numbers may cause issues.
+Use _only_ those numbers with those genes. Any other numbers may cause issues. (As of version 10.0, using incorrect numbers should just do nothing rather than causing issues.)
 
 ## Stats
 As of version 10.0, summoning for stats is no longer available. For previous versions:
