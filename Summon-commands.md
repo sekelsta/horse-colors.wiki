@@ -28,6 +28,8 @@ Gene names and allele numbers:
 Use _only_ those numbers with those genes. Any other numbers may cause issues.
 
 ## Stats
+As of version 10.0, summoning for stats is no longer available. For previous versions:
+
 To summon a horse with the best stat genes, use
 
 version 1.2.3 or earlier (make sure you have useGeneticStats enabled in the config):  `/summon horse_colors:horse_felinoid ~ ~ ~ {SpeedGenes:-1, HealthGenes:-1, JumpGenes:-1}`
