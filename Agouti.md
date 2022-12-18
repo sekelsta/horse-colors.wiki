@@ -52,3 +52,5 @@ _a_ is recessive, and causes a donkey to not show light points. In non-sorrel do
 _A_ is also called N for Normal
 
 _a_ is also called NLP for "No Light Points"
+
+For more info see https://vgl.ucdavis.edu/test/nlp-donkey
