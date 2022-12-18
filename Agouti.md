@@ -1,4 +1,6 @@
-Agouti is a coat color gene affecting the location of black pigment in horses.
+Agouti is a coat color gene affecting the location of black pigment in horses and light points in donkeys.
+
+### Horses
 
 **Bay and recessive black**
 
@@ -41,3 +43,12 @@ Seal brown describes horses which appear nearly black but have some red pigment 
 Wild bay describes horses which are like bay but have very little black pigment on the legs, usually only around the fetlock. Some think wild bay is also caused by a variant of agouti called _A<sup>+</sup>_.
 
 Genetic testing of a wild bay or seal brown horse will show _A_. This does not necessarily mean that they really have the same agouti allele as bay horses, only that if there is a difference we don't yet know what it is. Testing can recognize _a_, and then anything else is assumed to be _A_.
+
+### Donkeys
+In donkeys there are two known agouti alleles, which in this mod are called "_A_" and "_a_". At the molecular level these are not quite the same as the ones in horses. However, in terms of general function, donkey _A_ and horse _A_ both code for wildtype agouti (for their respective species), and donkey _a_ and horse _a_ both encode non-functional agouti variants.
+
+_a_ is recessive, and causes a donkey to not show light points. In non-sorrel donkeys (at least one _E_ for extension), it also means that the coat will be entirely black with no areas of red pigment.
+
+_A_ is also called N for Normal
+
+_a_ is also called NLP for "No Light Points"
