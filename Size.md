@@ -19,3 +19,6 @@ Many other genes also affect size. It is believed that in horses, a small number
 Size is not entirely genetic. For instance, a horse with a small mother will not be able to grow as large before birth and will remain smaller its whole life. How much smaller is based on [this study](https://royalsocietypublishing.org/doi/10.1098/rspb.1938.0029) which crossed Shetland ponies with Shire horses. They found that the foal's birth weight depended mainly on the size of its dam. As it grew, its own size genes started to have more of an effect, but never enough to overcome the influence from its birth weight.
 
 As of version 1.5.0, it should be pretty reasonable to breed down to 8.2 hands / 88 cm or up to 17.2 hands / 180 cm. It's trickier to breed down to 7.2 hands / 77 cm or up to 20.1 hands / 207 cm, and you can go a bit beyond that still but I really don't recommend it.
+
+### Donkeys
+Donkeys are on average a bit smaller than the horses.
