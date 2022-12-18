@@ -21,3 +21,5 @@ These are the testable color genes found in RHG.
 * [[Agouti]] (no light points)
 * [[KIT (White)]]
 * [[Albino]] (called the "Color" locus in other species)
+
+Mules and hinneys cannot be tested.
