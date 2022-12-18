@@ -28,7 +28,7 @@ Gene names and allele numbers:
 Use _only_ those numbers with those genes. Any other numbers may cause issues. (As of version 10.0, using incorrect numbers should just do nothing rather than causing issues.)
 
 ## Stats
-As of version 10.0, summoning for stats is no longer available. For previous versions:
+As of version 10.0, summoning for stats is **no longer available**. For previous versions:
 
 To summon a horse with the best stat genes, use
 
