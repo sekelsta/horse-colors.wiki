@@ -22,7 +22,7 @@ These are the testable color genes found in RHG.
 * [[KIT (White)]]
 * [[Albino]] (called the "Color" locus in other species)
 
-Mules and hinneys cannot be tested.
+Mules and hinnies cannot be tested.
 
 ### Other color genes
 Not all genes controlling color are testable. This is because not enough is known about them in real life for me to give accurate gene information.
