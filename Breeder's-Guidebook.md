@@ -8,6 +8,8 @@ From best to worst, most of the stats are described as "excellent", "good", "ave
 # Colors
 Genetic test results for the color genes are found in the "genetic tests" section.
 
+Note: This page is a bit old and a couple more color genes have been added since.
+
 ## Using horse simulator
 You can use [this interactive website](https://horse.jenniferhoffman.net/horse-color-genetics.html) to find out more about what your horse's color genetics mean. To translate, look at your horse's gene book line by line. For each gene, it will list the name and which two alleles your horse has.
 
