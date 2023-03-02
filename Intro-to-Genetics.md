@@ -1,4 +1,5 @@
 Children are similar to their parents because of genetics, the way traits are inherited from one generation to the next. Traits such as eye color, hair/fur color, and height are determined by genes, which are made of DNA.
+
 # DNA
 
 Here's a small piece of DNA. The left side shows how the atoms are arranged. It looks pretty complicated, but it's actually made of just four different types of pieces. We call them **A** for adenine, **T** for thymine, **C** for cytosine, and **G** for guanine. The right side shows how the pieces fit together. A is always across from T, and C is always across from G.
@@ -46,6 +47,25 @@ When we want to talk about an allele, it's really awkward to have to say things 
 By convention, uppercase names are for [dominant alleles](https://en.wikipedia.org/wiki/Dominance_(genetics)) while recessive alleles use lowercase. Alternately, the wild type allele of any gene can be named _**+**_.
 
 When deciding what to call an allele, the most important thing is that someone reading or listening knows which allele you mean.
+
+# Analogy to an instruction book
+If we compare genetics to instructions on how to build a car, then these comparisons might make sense:
+
+ * Genome - The full instructions on how to make a car.
+ * Genetics - Anything to do with instruction manuals in general. 
+ * Mutation - A change to the instructions. For instance, making the wheels square (oops!), or changing the paint color to red, or making the windshield a bit more aerodynamic.
+ * Chromosome - A book. One single volume, if the instructions were long enough to need multiple.
+ * Gene - A chapter about how to make a specific part of the car, like a tire or the windshield.
+ * Protein - An actual physical part of a car, like a tire or windshield.
+ * Allele - The exact chapter from a specific edition.
+ * Haplotype - The exact [portion of a book longer than a chapter] from a specific edition.
+ * Codon - A word.
+ * Base pair - A letter.
+ * Nucleotide - A glyph? The analogy's kind of breaking down, sorry.
+ * Nucleic acid - Paper and ink.
+ * DNA - A nice thick paper and waterproof ink that's good for long-term storage.
+ * mRNA - A really thin tracing paper and pencil for making a copy of a chapter and taking it over to the parts machine.
+ * Ribosome - A machine that makes mechanical parts.
 
 # Inheritance
 
