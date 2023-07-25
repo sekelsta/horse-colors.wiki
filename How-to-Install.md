@@ -1,3 +1,6 @@
+**UPDATE:** Forge is in the process of changing management and will soon be replaced with NeoForge. See here for more info: [https://neoforged.net/](https://neoforged.net/)
+I'll update these instructions once things seem stable.
+
 If this is your first mod, you may want to know how exactly to get it working. First off, like other mods, this is written in Java and requires the Java edition of Minecraft. As it is a Forge mod, it also requires Minecraft Forge.
 
 Note: This guide is for how to install individual mods, not modpacks.
