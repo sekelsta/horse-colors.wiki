@@ -1,16 +1,23 @@
-**UPDATE:** Forge is in the process of changing management and will soon be replaced with NeoForge. See here for more info: [https://neoforged.net/](https://neoforged.net/)
-I'll update these instructions once things seem stable.
-
-If this is your first mod, you may want to know how exactly to get it working. First off, like other mods, this is written in Java and requires the Java edition of Minecraft. As it is a Forge mod, it also requires Minecraft Forge.
+If this is your first mod, you may want to know how exactly to get it working. First off, like other mods, this is written in Java and requires the Java edition of Minecraft. As it is a Forge mod, it also requires Minecraft Forge or NeoForge.
 
 Note: This guide is for how to install individual mods, not modpacks.
 
-## Installing Minecraft Forge
-This is the Forge website: [files.minecraftforge.net/](files.minecraftforge.net/)
+## Installing Forge
+### For Minecraft 1.20.1:
+This is the NeoForged website: [https://neoforged.net/](https://neoforged.net/)
+
+Click the button that says "Latest NeoForge installer" and download the installer.
+
+Once you have done this, go to the "for both cases" section below.
+
+### For Minecraft 1.20.0 and earlier:
+This is the Minecraft Forge website: [files.minecraftforge.net/](files.minecraftforge.net/)
 
 On the left sidebar, you can pick a Minecraft version (e.g. 1.12.2, 1.15.2, 1.16.5). By default, the most recent stable version will be selected.
 
 You can download either the latest or the recommended version, and you want the "Installer". When you click, it will take you to an advertisement. **Be careful! Do not click any Download button on the center of the page!** To leave the advertisement, click "SKIP" at the top right. That will begin your download.
+
+### For both cases
 
 Once the file is downloaded, you will need to run it with Java. Double-clicking it may work, or there may be a right-click option to open with Java, otherwise from a terminal or command prompt the command `java -jar FILENAME` (but replace `FILENAME` with the actual file's name) will tell your computer to run it using Java. It should make a window asking if you want to install Forge for a client or server. Pick 'client', unless you're setting up a dedicated server.
 
