@@ -2,4 +2,4 @@ Tobiano is a pinto pattern caused by a dominant gene. Tobiano horses often have 
 
 The tobiano allele is represented as "To", and the non-tobiano allele is "+".
 
-<img src="https://i.imgur.com/IwDKSp0.png" width="300"/>
+<img src="https://i.imgur.com/2PRtKqp.png" width="300"/>
